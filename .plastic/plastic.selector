@@ -1,0 +1,3 @@
+repository "EmberWatch/EmberWatch@18968487970770@cloud"
+  path "/"
+    smartbranch "/main"
