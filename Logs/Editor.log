@@ -4679,3 +4679,51 @@ Memory consumption went from 0.65 GB to 0.65 GB.
 Total: 32.585400 ms (FindLiveObjects: 0.815400 ms CreateObjectMapping: 0.892600 ms MarkObjects: 30.301800 ms  DeleteObjects: 0.572800 ms)
 
 [Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=e1eaaf6b908b92840b10c1f54848708a): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=7e2a9f6a59021cb4f95631f982c1a3c3): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+All compiler errors have to be fixed before you can enter playmode!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.SceneView:ShowNotification (string)
+UnityEditor.SceneView:ShowCompileErrorNotification ()
+
+AcceleratorClientConnectionCallback - disconnected - :0
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '9184b8ab5668fdc0921eab19bc993347') in 0.016 seconds [static dependencies only]. Details - ImportResultOutputID=7b12711da11c94ad897442b4820d3f7b DependenciesID=48b3f226a9a92ea9b0c2a9ee0678d19f StaticDependenciesID=d13874725b9950f30625106f4952c8bf 
+Importing 'GUID: 00000000000000006100000000000000 - Path: ProjectSettings/GraphicsSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000006100000000000000' -> (Import Result ID: '77684c50b181a226f3077f11eb8bf7b1') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f9600466f06a676b7a4f639f6629ea48 DependenciesID=5ada4fcff95fec6086e98fa69a93ef5d StaticDependenciesID=10f4e11f3e5333ceb776b20c68c930c8 
+Importing 'GUID: 7adf56b00ce6c4b449f20a0023488c7c - Path: Assets/Settings/EmberWatch3DURP.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 7adf56b00ce6c4b449f20a0023488c7c' -> (Import Result ID: '94ab3f5d83456b28bd9d32c0f0cbe6e0') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=cbd982a4d3d80c794d0a9b5bc954680e DependenciesID=a7cef6ef41383a6b755024395643c541 StaticDependenciesID=56738607e515cc6ad54b4bc117b9c096 
+Importing 'GUID: fa69697be3070b04a893666f5947f18c - Path: Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow_PanelSettings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: fa69697be3070b04a893666f5947f18c' -> (Import Result ID: 'fd610f758162a52f34740bf6a6be4665') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=5726e19063be2ee1c1db3057114932de DependenciesID=feb851286da18cac9ed6104d4b6b1f61 StaticDependenciesID=486b33165844de05fe79785c8a0aa636 
+The following asset(s) located in immutable packages were unexpectedly altered. Making changes to immutable packages isn't recommended because the changes can be lost without any warning during Package Manager operations.
+  Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow_PanelSettings.asset
+Asset Pipeline Refresh (id=37b9014904198ad448be71302bb53220): Total: 0.126 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+MonoPathRemapper: Attempts to remap: 254716; Successful remaps: 18664
+Serialized file version minimum: 23, current 23
+[LAYOUT] About to save layout E:\小游戏\EmberWatch\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/yb.li/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-yb.li-6000.5.9-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-yb.li-6000.5.9 channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 0000000000004BF4, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000004BF4, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3576
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1787741015458,"processId":42600,"allocatedMemory":53470082,"memoryLabels":[{"Default":244164},{"Permanent":15516},{"NewDelete":74477},{"Thread":4197560},{"Manager":820453},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":846720},{"Material":24},{"GfxDevice":55328},{"Animation":952},{"Audio":1256},{"FreeType":8},{"FontEngine":736},{"Physics":2146},{"Physics2D":16},{"Serialization":4920},{"Input":45280},{"JobScheduler":256},{"TextLib":57142},{"Mono":48},{"MonoCode":128},{"ScriptingNativeRuntime":2080196},{"BaseObject":1623640},{"Resource":1208},{"Renderer":3080},{"Transform":4685},{"File":1032},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":11662},{"StaticString":3808},{"Utility":2673461},{"Curl":48},{"PoolAlloc":2360},{"AI":80},{"TypeTree":1211566},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":9224},{"WebRequest":5958},{"VR":47114},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":33059716},{"Camera":17},{"Secure":32561},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":920},{"Hierarchy":1176},{"UIElements":316584},{"CoreStats":13688},{"Identifiers":6768},{"Gui":267743},{"EditorUtility":277368},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4597814},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":35346},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":278},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3480},{"Windowing":456},{"TLS":416538},{"Licensing":888},{"AssetReference":32},{"IPCStream":32}]}
