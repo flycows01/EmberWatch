@@ -17,11 +17,30 @@ namespace EmberWatch
             cd -= Time.deltaTime;
             if (cd > 0f) return;
 
-            var target = FindTarget();
-            if (target != null)
+            if (data.isTrap)
             {
-                Fire(target);
-                cd = 1f / data.fireRate;
+                // 占位：陷阱 = 范围内 AoE 伤害（机制 S2-4 待 design 规格回填：减速/定身/触发方式/时长）。
+                bool hit = false;
+                foreach (var e in GameManager.Instance.waveManager.activeEnemies)
+                {
+                    if (e == null) continue;
+                    if (!data.targetsFlying && e.data.isFlying) continue;
+                    if (Vector3.Distance(transform.position, e.transform.position) <= data.range)
+                    {
+                        e.TakeDamage(data.damage);
+                        hit = true;
+                    }
+                }
+                if (hit) cd = 1f / data.fireRate;
+            }
+            else
+            {
+                var target = FindTarget();
+                if (target != null)
+                {
+                    Fire(target);
+                    cd = 1f / data.fireRate;
+                }
             }
         }
 

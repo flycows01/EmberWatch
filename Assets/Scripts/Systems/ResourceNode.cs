@@ -40,5 +40,15 @@ namespace EmberWatch
                 GreyboxSprite.Attach(mesh, ColorOf(type), new Vector2(1.4f, 1.4f), 5);
             }
         }
+
+        // G2：玩家走到范围内按采集键/点按 → 资源+（ResourceSystem.Add 已就绪），并标记枯竭、隐藏占位体。
+        public void Gather()
+        {
+            if (depleted) return;
+            depleted = true;
+            GameManager.Instance?.resources?.Add(type, amount);
+            var mesh = transform.Find("NodeMesh");
+            if (mesh != null) mesh.gameObject.SetActive(false);
+        }
     }
 }
