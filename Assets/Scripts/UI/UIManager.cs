@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
+using System.Collections;
 using System.Collections.Generic;
 
 namespace EmberWatch
@@ -16,6 +17,9 @@ namespace EmberWatch
         public Text coreText;
         public Text staminaText;
         public Text buildText;     // P0-1：建造菜单状态
+        public Text warningText;   // 黄昏/威胁预警演出（布景图例 S2-5）
+        public Text statusText;    // 实时状态行（场上敌人/波次/选中塔/模式）—— 验证"循环在跑"的数字证据
+        public Text flashText;     // 缺资源 / 不可建造 红字闪烁（替代纯日志）
 
         // 触控友好快捷栏（环形/快捷栏占位）：每个可建造塔一个按钮，另加建造开关 + 采集按钮
         readonly List<Button> _buildButtons = new List<Button>();
@@ -46,6 +50,37 @@ namespace EmberWatch
             staminaText = MakeText(cv.transform, "StaminaText", new Vector2(0.02f, 0.86f), 18);
             buildText = MakeText(cv.transform, "BuildText", new Vector2(0.5f, 0.02f), 18);
             buildText.alignment = TextAnchor.LowerCenter;
+
+            // 黄昏/威胁预警（布景图例 S2-5）：核心循环四阶段之一的"黄昏·预警"演出锚点
+            warningText = MakeText(cv.transform, "WarningText", new Vector2(0.5f, 0.80f), 24);
+            warningText.alignment = TextAnchor.MiddleCenter;
+            warningText.color = new Color(1f, 0.78f, 0.28f); // 暖橙警示（与营火橙区分：加描边语义靠文字前缀 ⚠）
+            warningText.text = "";
+
+            // 实时状态行：让"流程在跑"有数字证据（场上敌人数 / 波次进度 / 选中塔 / 建造模式）
+            statusText = MakeText(cv.transform, "StatusText", new Vector2(0.5f, 0.88f), 16);
+            statusText.alignment = TextAnchor.MiddleCenter;
+            statusText.color = new Color(0.75f, 1f, 0.85f);
+
+            // 缺资源 / 不可建造 红字闪烁（默认隐藏，触发时短暂出现）
+            flashText = MakeText(cv.transform, "FlashText", new Vector2(0.5f, 0.45f), 28);
+            flashText.alignment = TextAnchor.MiddleCenter;
+            flashText.color = new Color(1f, 0.35f, 0.30f);
+            flashText.text = "";
+            flashText.gameObject.SetActive(false);
+        }
+
+        // 实时状态行（每帧刷新）：模式 / 选中塔 / 场上敌人 / 波次进度。这是"循环在跑"的最直接数字证据。
+        void Update()
+        {
+            if (statusText == null || GameManager.Instance == null) return;
+            var gm = GameManager.Instance;
+            int enemies = gm.waveManager != null ? gm.waveManager.activeEnemies.Count : 0;
+            int wavesDone = gm.waveManager != null ? gm.waveManager.WavesCleared : 0;
+            int totalW = gm.waveManager != null ? gm.waveManager.TotalWaves : 0;
+            string mode = gm.isBuildMode ? "[建造ON]" : "[OFF]";
+            string sel = gm.buildController?.SelectedTower?.towerName ?? "-";
+            statusText.text = $"{mode} 选:{sel} | 敌:{enemies} | 波:{wavesDone}/{totalW}";
         }
 
         Text MakeText(Transform parent, string name, Vector2 anchor, int size)
@@ -64,6 +99,9 @@ namespace EmberWatch
         }
 
         public void ShowPhase(string s) { if (phaseText) phaseText.text = s; }
+
+        // 黄昏/威胁预警演出（布景图例 S2-5）：远烟/风信台词。空串 = 清除预警。
+        public void ShowWarning(string s) { if (warningText) warningText.text = s ?? ""; }
 
         public void UpdatePhase(GamePhase p, float t) { if (timerText) timerText.text = $"{t:0}s"; }
 
@@ -110,8 +148,31 @@ namespace EmberWatch
 
         public void FlashCannotAfford(string reason = null)
         {
-            // 灰盒阶段：先以日志提示，后续接红字闪烁（美术补丁 A4 对比度要求）
+            // 灰盒阶段：日志保留（调试用），同时用 HUD 红字闪烁给可见反馈
             Debug.LogWarning("[EmberWatch] 无法建造" + (reason != null ? "：" + reason : "（资源不足 / 夜间禁建 / 专注值耗尽）"));
+            if (flashText == null) return;
+            flashText.text = "✗ 无法建造" + (reason != null ? "：" + reason : "（资源不足 / 夜间禁建 / 专注值耗尽）");
+            if (_flashRoutine != null) StopCoroutine(_flashRoutine);
+            _flashRoutine = StartCoroutine(FlashRoutine());
+        }
+
+        Coroutine _flashRoutine;
+        IEnumerator FlashRoutine()
+        {
+            const float dur = 1.1f;
+            float t = 0f;
+            flashText.gameObject.SetActive(true);
+            while (t < dur)
+            {
+                float k = t / dur;
+                // 前 0.5 实红，后 0.6 淡出
+                float a = k < 0.5f ? 1f : Mathf.Clamp01(1f - (k - 0.5f) / 0.5f);
+                flashText.color = new Color(1f, 0.35f, 0.30f, a);
+                t += Time.deltaTime;
+                yield return null;
+            }
+            flashText.gameObject.SetActive(false);
+            _flashRoutine = null;
         }
 
         // 触控友好快捷栏：底部一排塔按钮 + 右上「建造」开关 + 「采集」按钮。

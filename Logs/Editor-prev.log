@@ -1,32 +1,32 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.5/staging' branch; Version is '6000.5.9f1 (b57deb96f08d) revision 11894251'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-yb.li" at "2026-08-26T09:21:08.5441449Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-yb.li" at "2026-08-27T02:46:17.0846741Z"
 OS: 'Windows 11  (10.0.22621) Professional' Language: 'zh' Physical Memory: 16041 MB
 BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-08-26T09:21:08Z
+Date: 2026-08-27T02:46:17Z
 [Licensing::Client] Error: HandshakeResponse reported an error:
 	ResponseCode: 505
 	ResponseStatus: Unsupported protocol version '1.18.3'.
 [Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-yb.li"
 [Licensing::IpcConnector] LicenseClient-yb.li channel disconnected successfully.
 [Licensing::IpcConnector] Channel LicenseClient-yb.li-6000.5.9 doesn't exist
-[Licensing::Module] Successfully launched the LicensingClient (PId: 39788)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-yb.li-6000.5.9" at "2026-08-26T09:21:10.4621145Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 39788, path: "D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] Successfully launched the LicensingClient (PId: 1868)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-yb.li-6000.5.9" at "2026-08-27T02:46:18.9846511Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 1868, path: "D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.3+d7ffd15
-  Session Id:              85d56674d077485e9447a6e8575a2733
-  Correlation Id:          40542242ef9ee44582ad8da2aa142132
-  External correlation Id: 4177106268773048258
+  Session Id:              45ac26a33eee4f2db8adadf0d0a9ad58
+  Correlation Id:          f89484b9fe43de3f4e24edcee12a7c7c
+  External correlation Id: 9031965229001685589
   Machine Id:              Ri4xSdzTmwAQtz9HaIdGPAouRLs=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-yb.li-6000.5.9" (connect: 0.85s, validation: 0.39s, handshake: 0.00s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-yb.li-6000.5.9-notifications" at "2026-08-26T09:21:10.8532467Z"
-[Licensing::Module] Connected to LicensingClient (PId: 39788, launch time: 0.02, total connection time: 1.24s)
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-yb.li-6000.5.9" (connect: 0.85s, validation: 0.23s, handshake: 0.00s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-yb.li-6000.5.9-notifications" at "2026-08-27T02:46:19.2212619Z"
+[Licensing::Module] Connected to LicensingClient (PId: 1868, launch time: 0.02, total connection time: 1.09s)
 [Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated the access token 87nVOBTrFR...
+[Licensing::Module] Successfully updated the access token EXBiUCo0ti...
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: 18968488015446-UnityPersXXXX
@@ -35,7 +35,7 @@ Date: 2026-08-26T09:21:08Z
   Expiration: Unlimited
 [Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
 [Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] Licensing Background thread has ended after 2.37s
+[Licensing::Module] Licensing Background thread has ended after 2.18s
 
 COMMAND LINE ARGUMENTS:
 D:\Program Files (x86)\Unity Hub\Editor\6000.5.9f1\Editor\Unity.exe
@@ -49,9 +49,9 @@ production
 -licensingIpc
 LicenseClient-yb.li
 -hubSessionId
-d4c824e0-416b-4a0a-9b7e-8f4eb44f5587
+f25709ef-c228-4acf-a62b-24eb5e51ce63
 -accessToken
-87nVOBTrFR0_7kBCNjyjmrXrxp3CsrwCv7_UFkfrU_I011f
+EXBiUCo0tiw4vuH8uMXjXrZxuM68IySafyN6YwWPPo4011f
 Successfully changed project path to: E:\小游戏\EmberWatch
 E:/小游戏/EmberWatch
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
@@ -91,22 +91,22 @@ E:/小游戏/EmberWatch
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [41868]  Target information:
+Player connection [21432]  Target information:
 
-Player connection [41868]  * "[IP] 172.27.0.1 [Port] 55504 [Flags] 2 [Guid] 358927917 [EditorId] 358927917 [Version] 1048832 [Id] WindowsEditor(7,hz-yb-li-) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [21432]  * "[IP] 172.27.0.1 [Port] 55504 [Flags] 2 [Guid] 799722594 [EditorId] 799722594 [Version] 1048832 [Id] WindowsEditor(7,hz-yb-li-) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [41868]  * "[IP] 192.168.63.1 [Port] 55504 [Flags] 2 [Guid] 358927917 [EditorId] 358927917 [Version] 1048832 [Id] WindowsEditor(7,hz-yb-li-) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [21432]  * "[IP] 192.168.63.1 [Port] 55504 [Flags] 2 [Guid] 799722594 [EditorId] 799722594 [Version] 1048832 [Id] WindowsEditor(7,hz-yb-li-) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [41868]  * "[IP] 192.168.111.1 [Port] 55504 [Flags] 2 [Guid] 358927917 [EditorId] 358927917 [Version] 1048832 [Id] WindowsEditor(7,hz-yb-li-) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [21432]  * "[IP] 192.168.111.1 [Port] 55504 [Flags] 2 [Guid] 799722594 [EditorId] 799722594 [Version] 1048832 [Id] WindowsEditor(7,hz-yb-li-) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [41868]  * "[IP] 10.35.100.185 [Port] 55504 [Flags] 2 [Guid] 358927917 [EditorId] 358927917 [Version] 1048832 [Id] WindowsEditor(7,hz-yb-li-) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [21432]  * "[IP] 192.168.3.3 [Port] 55504 [Flags] 2 [Guid] 799722594 [EditorId] 799722594 [Version] 1048832 [Id] WindowsEditor(7,hz-yb-li-) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [41868] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [41868] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [21432] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [21432] Host joined alternative multi-casting on [225.0.0.222:34997]...
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
-[Package Manager] Connected to IPC stream "Upm-39184" after 0.7 seconds.
+[Package Manager] Connected to IPC stream "Upm-32264" after 0.3 seconds.
 [Licensing::Client] Successfully resolved entitlement details
 Library Redirect Path: Library/
 [Physics::Module] Selected backend.
@@ -115,6 +115,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
+Artifact Garbage Collection - Removed 2 unused hashed content files
 Initialize engine version: 6000.5.9f1 (b57deb96f08d)
 [Subsystems] Discovering subsystems at path D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Resources/UnitySubsystems
 [Subsystems] Discovering subsystems at path E:/小游戏/EmberWatch/Assets
@@ -130,35 +131,35 @@ Mono path[0] = 'D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/M
 Mono path[1] = 'D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56184
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56264
 CodeReloadManager initialized
 ImportWorker Server TCP listen port: 0
 AcceleratorClientConnectionCallback - disconnected - :0
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.002611 seconds.
+Registered in 0.001682 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.777 seconds
-Domain Reload Profiling: 1300ms
-	BeginReloadAssembly (164ms)
-		CreateAndSetChildDomain (5ms)
-	RebuildCommonClasses (5ms)
-	RebuildNativeTypeToScriptingClass (19ms)
-	initialDomainReloadingComplete (73ms)
-	LoadAllAssembliesAndSetupDomain (261ms)
-		LoadAssemblies (152ms)
-		AnalyzeDomain (192ms)
-			TypeCache.Refresh (190ms)
-				TypeCache.ScanAssembly (176ms)
-	FinalizeReload (778ms)
+- Finished resetting the current domain, in  0.819 seconds
+Domain Reload Profiling: 1277ms
+	BeginReloadAssembly (126ms)
+		CreateAndSetChildDomain (17ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (67ms)
+	LoadAllAssembliesAndSetupDomain (245ms)
+		LoadAssemblies (106ms)
+		AnalyzeDomain (181ms)
+			TypeCache.Refresh (180ms)
+				TypeCache.ScanAssembly (167ms)
+	FinalizeReload (821ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (84ms)
-			ProcessInitializeOnLoadAttributes (95ms)
-			ProcessInitializeOnLoadMethodAttributes (526ms)
+			BeforeProcessingInitializeOnLoad (118ms)
+			ProcessInitializeOnLoadAttributes (96ms)
+			ProcessInitializeOnLoadMethodAttributes (539ms)
 [Licensing::Client] Successfully resolved entitlement details
 Application.AssetDatabase Initial Refresh Start
 [Package Manager] Restoring resolved packages state from cache
@@ -206,7 +207,6 @@ Application.AssetDatabase Initial Refresh Start
 [Package Manager] Done registering packages in 0.01 seconds
 Asset Packages/com.unity.render-pipelines.universal/Tests/Editor/Tools/Converters/ReadonlyMaterialConverter/ReadonlyMaterialConverterTests.MaterialReferenceBuilder.cs has no meta file, but it's in an immutable folder. The asset will be ignored.
 Asset Packages/com.unity.render-pipelines.universal/Tests/Editor/Tools/Converters/ReadonlyMaterialConverter/ReadonlyMaterialConverterTests.MaterialReferenceChanger.cs has no meta file, but it's in an immutable folder. The asset will be ignored.
-[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
 info: Microsoft.Hosting.Lifetime[14]
       Now listening on: http://localhost:80
 info: Microsoft.Hosting.Lifetime[0]
@@ -222,7 +222,7 @@ info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 42.0481ms
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 46.3666ms
 Starting: D:\Program Files (x86)\Unity Hub\Editor\6000.5.9f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
 WorkingDir: E:/小游戏/EmberWatch
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
@@ -240,714 +240,496 @@ info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 56.9165ms
-info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - application/grpc -
-info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
-      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
-info: Unity.ILPP.Runner.PostProcessingPipeline[0]
-      Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 142 defines and 318 references
-info: Unity.ILPP.Runner.PostProcessingPipeline[0]
-      processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
-info: Unity.ILPP.Runner.PostProcessingPipeline[0]
-      running Unity.Jobs.CodeGen.JobsILPostProcessor
-info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
-      Resolved Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with Library\Bee\artifacts\1900b0aE.dag\Unity.Collections.dll
-info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
-      Resolved UnityEditor.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with D:\Program Files (x86)\Unity Hub\Editor\6000.5.9f1\Editor\Data\Managed\UnityEngine\UnityEditor.CoreModule.dll
-info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
-      Resolved UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with D:\Program Files (x86)\Unity Hub\Editor\6000.5.9f1\Editor\Data\Managed\UnityEngine\UnityEngine.CoreModule.dll
-info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
-      Resolved Unity.Scripting, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with D:\Program Files (x86)\Unity Hub\Editor\6000.5.9f1\Editor\Data\Managed\UnityEngine\Unity.Scripting.dll
-info: Unity.ILPP.Runner.PostProcessingPipeline[0]
-      running zzzUnity.Burst.CodeGen.BurstILPostProcessor
-info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
-      Resolved Unity.Burst.Cecil.Rocks, Version=0.11.6.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with Library\PackageCache\com.unity.burst@2f3d916873ea\Unity.Burst.CodeGen\Unity.Burst.Cecil.Rocks.dll
-info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
-      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
-info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - 200 - application/grpc 451.5327ms
-info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - application/grpc -
-info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
-      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
-info: Unity.ILPP.Runner.PostProcessingPipeline[0]
-      Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 140 defines and 360 references
-info: Unity.ILPP.Runner.PostProcessingPipeline[0]
-      processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
-info: Unity.ILPP.Runner.PostProcessingPipeline[0]
-      running Unity.Jobs.CodeGen.JobsILPostProcessor
-info: Unity.ILPP.Runner.PostProcessingPipeline[0]
-      running zzzUnity.Burst.CodeGen.BurstILPostProcessor
-info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
-      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
-info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - 200 - application/grpc 10.9557ms
-ExitCode: 0 Duration: 3s280ms
-[739/949    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
-[941/949    2s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
-Assets\Scripts\Systems\GreyboxGUI.cs(56,27): warning CS0618: 'Object.FindObjectsOfType<T>()' is obsolete: 'Object.FindObjectsOfType has been deprecated. Use Object.FindObjectsByType instead which lets you decide whether you need the results sorted or not.  FindObjectsOfType sorts the results by InstanceID but if you do not need this using FindObjectSortMode.None is considerably faster.'
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 55.7941ms
+ExitCode: 3 Duration: 1s698ms
+[745/959    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[947/959    1s] Csc Library/Bee/artifacts/1900b0aE.dag/EmberWatch.dll (+2 others)
+##### CommandLine
+"D:\Program Files (x86)\Unity Hub\Editor\6000.5.9f1\Editor\Data\DotNetSdk\dotnet.exe" exec "D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/DotNetSdk/sdk/8.0.318/Roslyn/bincore/csc.dll" /nostdlib /noconfig /shared "@Library/Bee/artifacts/1900b0aE.dag/EmberWatch.rsp" "@Library/Bee/artifacts/1900b0aE.dag/EmberWatch.rsp2"
+##### Contents of Library\Bee\artifacts\1900b0aE.dag\EmberWatch.rsp
+-target:library
+-out:"Library/Bee/artifacts/1900b0aE.dag/EmberWatch.dll"
+-refout:"Library/Bee/artifacts/1900b0aE.dag/EmberWatch.ref.dll"
+-define:UNITY_6000_5_9
+-define:UNITY_6000_5
+-define:UNITY_6000
+-define:UNITY_5_3_OR_NEWER
+-define:UNITY_5_4_OR_NEWER
+-define:UNITY_5_5_OR_NEWER
+-define:UNITY_5_6_OR_NEWER
+-define:UNITY_2017_1_OR_NEWER
+-define:UNITY_2017_2_OR_NEWER
+-define:UNITY_2017_3_OR_NEWER
+-define:UNITY_2017_4_OR_NEWER
+-define:UNITY_2018_1_OR_NEWER
+-define:UNITY_2018_2_OR_NEWER
+-define:UNITY_2018_3_OR_NEWER
+-define:UNITY_2018_4_OR_NEWER
+-define:UNITY_2019_1_OR_NEWER
+-define:UNITY_2019_2_OR_NEWER
+-define:UNITY_2019_3_OR_NEWER
+-define:UNITY_2019_4_OR_NEWER
+-define:UNITY_2020_1_OR_NEWER
+-define:UNITY_2020_2_OR_NEWER
+-define:UNITY_2020_3_OR_NEWER
+-define:UNITY_2021_1_OR_NEWER
+-define:UNITY_2021_2_OR_NEWER
+-define:UNITY_2021_3_OR_NEWER
+-define:UNITY_2022_1_OR_NEWER
+-define:UNITY_2022_2_OR_NEWER
+-define:UNITY_2022_3_OR_NEWER
+-define:UNITY_2023_1_OR_NEWER
+-define:UNITY_2023_2_OR_NEWER
+-define:UNITY_2023_3_OR_NEWER
+-define:UNITY_6000_0_OR_NEWER
+-define:UNITY_6000_1_OR_NEWER
+-define:UNITY_6000_2_OR_NEWER
+-define:UNITY_6000_3_OR_NEWER
+-define:UNITY_6000_4_OR_NEWER
+-define:UNITY_6000_5_OR_NEWER
+-define:PLATFORM_ARCH_64
+-define:UNITY_64
+-define:UNITY_INCLUDE_TESTS
+-define:ENABLE_AR
+-define:ENABLE_AUDIO
+-define:ENABLE_AUDIO_SCRIPTABLE_PIPELINE
+-define:ENABLE_CACHING
+-define:ENABLE_CLOTH
+-define:ENABLE_EVENT_QUEUE
+-define:ENABLE_MICROPHONE
+-define:ENABLE_MULTIPLE_DISPLAYS
+-define:ENABLE_PHYSICS
+-define:ENABLE_TEXTURE_STREAMING
+-define:ENABLE_VIRTUALTEXTURING
+-define:ENABLE_LZMA
+-define:ENABLE_UNITYEVENTS
+-define:ENABLE_VR
+-define:ENABLE_WEBCAM
+-define:ENABLE_UNITYWEBREQUEST
+-define:ENABLE_WWW
+-define:ENABLE_CLOUD_SERVICES
+-define:ENABLE_CLOUD_SERVICES_ADS
+-define:ENABLE_CLOUD_SERVICES_USE_WEBREQUEST
+-define:ENABLE_UNITY_CONSENT
+-define:ENABLE_UNITY_CLOUD_IDENTIFIERS
+-define:ENABLE_CLOUD_SERVICES_CRASH_REPORTING
+-define:ENABLE_CLOUD_SERVICES_NATIVE_CRASH_REPORTING
+-define:ENABLE_CLOUD_SERVICES_PURCHASING
+-define:ENABLE_CLOUD_SERVICES_ANALYTICS
+-define:ENABLE_CLOUD_SERVICES_BUILD
+-define:ENABLE_EDITOR_GAME_SERVICES
+-define:ENABLE_UNITY_GAME_SERVICES_ANALYTICS_SUPPORT
+-define:ENABLE_CLOUD_LICENSE
+-define:ENABLE_EDITOR_HUB_LICENSE
+-define:ENABLE_WEBSOCKET_CLIENT
+-define:ENABLE_GENERATE_NATIVE_PLUGINS_FOR_ASSEMBLIES_API
+-define:ENABLE_DIRECTOR_AUDIO
+-define:ENABLE_DIRECTOR_TEXTURE
+-define:ENABLE_MANAGED_JOBS
+-define:ENABLE_MANAGED_TRANSFORM_JOBS
+-define:ENABLE_MANAGED_ANIMATION_JOBS
+-define:ENABLE_MANAGED_AUDIO_JOBS
+-define:ENABLE_MANAGED_UNITYTLS
+-define:INCLUDE_DYNAMIC_GI
+-define:ENABLE_SCRIPTING_GC_WBARRIERS
+-define:PLATFORM_SUPPORTS_MONO
+-define:RENDER_SOFTWARE_CURSOR
+-define:ENABLE_MARSHALLING_TESTS
+-define:ENABLE_VIDEO
+-define:ENABLE_NAVIGATION_OFFMESHLINK_TO_NAVMESHLINK
+-define:ENABLE_ACCELERATOR_CLIENT_DEBUGGING
+-define:ENABLE_ACCESSIBILITY_SCREEN_READER
+-define:TEXTCORE_1_0_OR_NEWER
+-define:EDITOR_ONLY_NAVMESH_BUILDER_DEPRECATED
+-define:PLATFORM_STANDALONE_WIN
+-define:PLATFORM_STANDALONE
+-define:UNITY_STANDALONE_WIN
+-define:UNITY_STANDALONE
+-define:ENABLE_RUNTIME_GI
+-define:ENABLE_MOVIES
+-define:ENABLE_NETWORK
+-define:ENABLE_NVIDIA
+-define:ENABLE_AMD
+-define:ENABLE_CRUNCH_TEXTURE_COMPRESSION
+-define:ENABLE_CLOUD_SERVICES_ENGINE_DIAGNOSTICS
+-define:ENABLE_OUT_OF_PROCESS_CRASH_HANDLER
+-define:ENABLE_CLUSTER_SYNC
+-define:ENABLE_CLUSTERINPUT
+-define:PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP
+-define:GFXDEVICE_WAITFOREVENT_MESSAGEPUMP
+-define:PLATFORM_USES_EXPLICIT_MEMORY_MANAGER_INITIALIZER
+-define:PLATFORM_SUPPORTS_WAIT_FOR_PRESENTATION
+-define:PLATFORM_SUPPORTS_SPLIT_GRAPHICS_JOBS
+-define:PLATFORM_USES_VULKAN_OLD_SWAPCHAIN
+-define:USE_READ_ASYNC_MANAGED_API
+-define:ENABLE_MONO
+-define:NET_STANDARD_2_0
+-define:NET_STANDARD
+-define:NET_STANDARD_2_1
+-define:NETSTANDARD
+-define:NETSTANDARD2_1
+-define:ENABLE_PROFILER
+-define:DEBUG
+-define:TRACE
+-define:UNITY_ASSERTIONS
+-define:UNITY_EDITOR
+-define:UNITY_EDITOR_64
+-define:UNITY_EDITOR_WIN
+-define:ENABLE_UNITY_COLLECTIONS_CHECKS
+-define:ENABLE_BURST_AOT
+-define:UNITY_TEAM_LICENSE
+-define:ENABLE_CUSTOM_RENDER_TEXTURE
+-define:ENABLE_DIRECTOR
+-define:ENABLE_LOCALIZATION
+-define:ENABLE_SPRITES
+-define:ENABLE_TERRAIN
+-define:ENABLE_TILEMAP
+-define:ENABLE_TIMELINE
+-define:ENABLE_INPUT_SYSTEM
+-define:ENABLE_LEGACY_INPUT_MANAGER
+-define:TEXTCORE_FONT_ENGINE_1_5_OR_NEWER
+-define:TEXTCORE_TEXT_ENGINE_1_5_OR_NEWER
+-define:TEXTCORE_FONT_ENGINE_1_6_OR_NEWER
+-define:CSHARP_7_OR_LATER
+-define:CSHARP_7_3_OR_NEWER
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/Microsoft.Bcl.AsyncInterfaces.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/Microsoft.Extensions.DependencyInjection.Abstractions.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/Microsoft.Extensions.Logging.Abstractions.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Collections.Immutable.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Diagnostics.DiagnosticSource.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.IO.Hashing.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Reflection.Metadata.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Runtime.CompilerServices.Unsafe.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Text.Encodings.Web.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Text.Json.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEditor.Graphs.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/Unity.Scripting.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.AIModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.AccessibilityModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.AdaptivePerformanceModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.AssetComplianceModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.BuildProfileModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.ClothModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.ContentLoadModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.CoreBusinessMetricsModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.CoreModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.DeviceSimulatorModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.DiagnosticsModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.EditorToolbarModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.EmbreeModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.GIModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.GenericRemoteModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.GraphToolkitModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.GraphViewModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.GraphicsStateCollectionSerializerModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.GridAndSnapModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.GridModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.HierarchyModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.LightingModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.MathematicsModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.MediaModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.MultiplayerModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.Physics2DModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.PhysicsCore2DModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.PhysicsModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.PlayModeModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.PresetsUIModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.ProjectAuditorModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.PropertiesModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.QuickInstallModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.QuickSearchModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.SafeModeModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.SceneTemplateModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.SceneViewModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.ShaderBuildSettingsModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.ShaderCompilationModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.ShaderFoundryModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.SketchUpModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.SpriteMaskModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.SpriteShapeModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.SubstanceModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.TerrainModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.TextCoreFontEngineModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.TextCoreTextEngineModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.TextRenderingModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.TilemapModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.TreeModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.U2DModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIAutomationModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIBuilderModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIElementsModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIElementsSamplesModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIToolkitAuthoringModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.UmbraModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.UnityConnectModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.VFXModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.VectorGraphicsModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.VideoModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.XRModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEditor.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.ARModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.AdaptivePerformanceModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.AnimationModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.AudioModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.ClusterInputModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.ClusterRendererModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.ContentLoadModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.CoreModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.CrashReportingModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.DSPGraphModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.GIModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.GameCenterModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.GraphicsStateCollectionSerializerModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.GridModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.HierarchyCoreModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.HotReloadModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.IMGUIModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.IdentifiersModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.ImageConversionModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.InputForUIModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.InputLegacyModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.InputModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.InsightsModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.JSONSerializeModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.LocalizationModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.MarshallingModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.MathematicsModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.MultiplayerModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.PerformanceReportingModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.Physics2DModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.PhysicsBackendPhysXModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.PhysicsCore2DModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.PhysicsModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.PropertiesModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.RenderAs2DModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.ScriptingModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.ShaderVariantAnalyticsModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.SharedInternalsModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.SpriteMaskModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.SpriteShapeModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.StreamingModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.SubstanceModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.SubsystemsModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.TLSModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.TerrainModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.TextCoreFontEngineModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.TextCoreTextEngineModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.TextRenderingModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.TilemapModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.U2DRuntimeModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.UIElementsModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.UIModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityAnalyticsCommonModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityConnectModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityConsentModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityCurlModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.VFXModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.VectorGraphicsModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.VirtualTexturingModule.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine/UnityEngine.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/Extensions/2.0.0/System.Runtime.InteropServices.WindowsRuntime.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.ComponentModel.Composition.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Core.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Data.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Drawing.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.IO.Compression.FileSystem.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Net.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Numerics.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Runtime.Serialization.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.ServiceModel.Web.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Transactions.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Web.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Windows.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Xml.Linq.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Xml.Serialization.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Xml.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/mscorlib.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/Microsoft.Win32.Primitives.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.AppContext.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Buffers.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.Concurrent.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.NonGeneric.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.Specialized.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.EventBasedAsync.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.Primitives.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.TypeConverter.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Console.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Data.Common.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Contracts.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Debug.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.FileVersionInfo.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Process.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.StackTrace.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.TextWriterTraceListener.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Tools.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.TraceSource.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Tracing.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Drawing.Primitives.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Dynamic.Runtime.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.Calendars.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.Extensions.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Compression.ZipFile.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Compression.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.DriveInfo.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.Primitives.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.Watcher.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.IsolatedStorage.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.MemoryMappedFiles.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Pipes.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.UnmanagedMemoryStream.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Expressions.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Parallel.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Queryable.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Memory.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Http.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.NameResolution.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.NetworkInformation.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Ping.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Primitives.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Requests.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Security.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Sockets.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.WebHeaderCollection.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.WebSockets.Client.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.WebSockets.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Numerics.Vectors.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ObjectModel.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.DispatchProxy.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.ILGeneration.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.Lightweight.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Extensions.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Primitives.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.Reader.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.ResourceManager.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.Writer.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.CompilerServices.VisualC.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Extensions.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Handles.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.InteropServices.RuntimeInformation.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.InteropServices.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Numerics.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Formatters.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Json.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Primitives.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Xml.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Claims.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Algorithms.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Csp.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Encoding.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Primitives.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.X509Certificates.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Principal.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.SecureString.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Text.Encoding.Extensions.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Text.Encoding.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Text.RegularExpressions.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Overlapped.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Tasks.Extensions.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Tasks.Parallel.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Tasks.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Thread.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.ThreadPool.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Timer.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ValueTuple.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.ReaderWriter.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XDocument.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XPath.XDocument.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XPath.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XmlDocument.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XmlSerializer.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/NetStandard/ref/2.1.0/netstandard.dll"
+-r:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll"
+-r:"Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Lib/Editor/TextMateSharp/Onigwrap/OnigwrapPlastic.dll"
+-r:"Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Lib/Editor/TextMateSharp/TextMateSharpPlastic.Grammars.dll"
+-r:"Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Lib/Editor/TextMateSharp/TextMateSharpPlastic.dll"
+-r:"Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Lib/Editor/Unity.Plastic.Antlr3.Runtime.dll"
+-r:"Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Lib/Editor/Unity.Plastic.Newtonsoft.Json.dll"
+-r:"Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Lib/Editor/log4netPlastic.dll"
+-r:"Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Lib/Editor/unityplastic.dll"
+-r:"Library/PackageCache/com.unity.collections@ec2c217e4cb2/Unity.Collections.LowLevel.ILSupport/Unity.Collections.LowLevel.ILSupport.dll"
+-r:"Library/PackageCache/com.unity.ext.nunit@44f7d31723bd/net472/unity-custom/nunit.framework.dll"
+-r:"Library/PackageCache/com.unity.nuget.mono-cecil@ecb9724e46ff/Mono.Cecil.dll"
+-r:"Library/PackageCache/com.unity.visualscripting@4edfcc09512f/Editor/VisualScripting.Core/Dependencies/DotNetZip/Unity.VisualScripting.IonicZip.dll"
+-r:"Library/PackageCache/com.unity.visualscripting@4edfcc09512f/Editor/VisualScripting.Core/Dependencies/YamlDotNet/Unity.VisualScripting.YamlDotNet.dll"
+-r:"Library/PackageCache/com.unity.visualscripting@4edfcc09512f/Editor/VisualScripting.Core/EditorAssetResources/Unity.VisualScripting.TextureAssets.dll"
+-r:"Library/PackageCache/com.unity.visualscripting@4edfcc09512f/Runtime/VisualScripting.Flow/Dependencies/NCalc/Unity.VisualScripting.Antlr3.Runtime.dll"
+-r:"Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Runtime.ref.dll"
+-r:"Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.ref.dll"
+-r:"Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.ref.dll"
+-analyzer:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/analyzers/dotnet/roslyn4.0/cs/Microsoft.Extensions.Logging.Generators.dll"
+-analyzer:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/analyzers/dotnet/roslyn4.0/cs/System.Text.Json.SourceGeneration.dll"
+-analyzer:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Tools/BuildPipeline/Unity.Analyzers.Common/Unity.Analyzers.Common.dll"
+-analyzer:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Tools/BuildPipeline/Unity.Analyzers.LongLiving/Unity.Analyzers.LongLiving.dll"
+-analyzer:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.Properties.SourceGenerator.dll"
+-analyzer:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.SourceGenerators.dll"
+-analyzer:"D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll"
+"Assets/Scripts/Core/GameManager.cs"
+"Assets/Scripts/Core/IInputProvider.cs"
+"Assets/Scripts/Data/EnemyData.cs"
+"Assets/Scripts/Data/GreyboxMaterial.cs"
+"Assets/Scripts/Data/GreyboxSprite.cs"
+"Assets/Scripts/Data/LevelConfig.cs"
+"Assets/Scripts/Data/LevelConfigFactory.cs"
+"Assets/Scripts/Data/ResourceNodeSpec.cs"
+"Assets/Scripts/Data/ResourceType.cs"
+"Assets/Scripts/Data/TowerData.cs"
+"Assets/Scripts/Data/WaveData.cs"
+"Assets/Scripts/Systems/BlockerRegistry.cs"
+"Assets/Scripts/Systems/BuildController.cs"
+"Assets/Scripts/Systems/BuildSystem.cs"
+"Assets/Scripts/Systems/Enemy.cs"
+"Assets/Scripts/Systems/GreyboxCanvas.cs"
+"Assets/Scripts/Systems/GreyboxGUI.cs"
+"Assets/Scripts/Systems/KeyboardMouseInput.cs"
+"Assets/Scripts/Systems/PlayerController.cs"
+"Assets/Scripts/Systems/ResourceNode.cs"
+"Assets/Scripts/Systems/ResourceSystem.cs"
+"Assets/Scripts/Systems/TouchInput.cs"
+"Assets/Scripts/Systems/TowerBase.cs"
+"Assets/Scripts/Systems/TowerSlot.cs"
+"Assets/Scripts/Systems/WaveManager.cs"
+"Assets/Scripts/UI/UIManager.cs"
+-langversion:9.0
+/deterministic
+/optimize+
+/debug:portable
+/nologo
+/RuntimeMetadataVersion:v4.0.30319
+/nowarn:0169
+/nowarn:0649
+/nowarn:0282
+/nowarn:1701
+/nowarn:1702
+/utf8output
+/preferreduilang:en-US
+/additionalfile:"Library/Bee/artifacts/1900b0aE.dag/EmberWatch.UnityAdditionalFile.txt"
+##### Custom Environment Variables
+DOTNET_HOST_PATH=D:\Program Files (x86)\Unity Hub\Editor\6000.5.9f1\Editor\Data\DotNetSdk\dotnet.exe
+DOTNET_MULTILEVEL_LOOKUP=0
+##### ExitCode
+1
+##### Output
+Assets\Scripts\Core\GameManager.cs(191,80): error CS0234: The type or namespace name 'Renderer2DData' does not exist in the namespace 'UnityEngine.Rendering.Universal' (are you missing an assembly reference?)
+*** Tundra build failed (1.64 seconds), 2 items updated, 959 evaluated
+## Script Compilation Error for: Csc Library/Bee/artifacts/1900b0aE.dag/EmberWatch.dll (+2 others)
+## CmdLine: "D:\Program Files (x86)\Unity Hub\Editor\6000.5.9f1\Editor\Data\DotNetSdk\dotnet.exe" exec "D:/Program Files (x86)/Unity Hub/Editor/6000.5.9f1/Editor/Data/DotNetSdk/sdk/8.0.318/Roslyn/bincore/csc.dll" /nostdlib /noconfig /shared "@Library/Bee/artifacts/1900b0aE.dag/EmberWatch.rsp" "@Library/Bee/artifacts/1900b0aE.dag/EmberWatch.rsp2"
+## Output:
+Assets\Scripts\Core\GameManager.cs(191,80): error CS0234: The type or namespace name 'Renderer2DData' does not exist in the namespace 'UnityEngine.Rendering.Universal' (are you missing an assembly reference?)
 
-Assets\Scripts\Systems\ResourceSystem.cs(19,46): warning UAC1009: Field 'inventory' uses an unsupported type 'System.Collections.Generic.Dictionary<EmberWatch.ResourceType, int>'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.5/Documentation/Manual/script-serialization-analyzer.html#uac1009)
-[942/949    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
-[943/949    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
-Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 142 defines and 318 references
-
-processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
-
-running Unity.Jobs.CodeGen.JobsILPostProcessor
-
-running zzzUnity.Burst.CodeGen.BurstILPostProcessor
-[944/949    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
-Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 140 defines and 360 references
-
-processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
-
-running Unity.Jobs.CodeGen.JobsILPostProcessor
-
-running zzzUnity.Burst.CodeGen.BurstILPostProcessor
-[945/949    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
-[946/949    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
-[947/949    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
-[948/949    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
-*** Tundra build success (3.21 seconds), 9 items updated, 949 evaluated
-Assets\Scripts\Systems\GreyboxGUI.cs(56,27): warning CS0618: 'Object.FindObjectsOfType<T>()' is obsolete: 'Object.FindObjectsOfType has been deprecated. Use Object.FindObjectsByType instead which lets you decide whether you need the results sorted or not.  FindObjectsOfType sorts the results by InstanceID but if you do not need this using FindObjectSortMode.None is considerably faster.'
-Assets\Scripts\Systems\ResourceSystem.cs(19,46): warning UAC1009: Field 'inventory' uses an unsupported type 'System.Collections.Generic.Dictionary<EmberWatch.ResourceType, int>'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.5/Documentation/Manual/script-serialization-analyzer.html#uac1009)
-AssetDatabase: script compilation time: 4.116853s
-Begin MonoManager ReloadAssembly
-Refreshing native plugins compatible for Editor in 4.28 ms, found 4 plugins.
-Native extension for WindowsStandalone target not found
-ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  3.183 seconds
-Domain Reload Profiling: 4353ms
-	BeginReloadAssembly (367ms)
-		DisableScriptedObjects (29ms)
-		CreateAndSetChildDomain (164ms)
-	RebuildCommonClasses (10ms)
-	RebuildNativeTypeToScriptingClass (17ms)
-	initialDomainReloadingComplete (75ms)
-	LoadAllAssembliesAndSetupDomain (700ms)
-		LoadAssemblies (488ms)
-		AnalyzeDomain (221ms)
-			TypeCache.Refresh (160ms)
-				TypeCache.ScanAssembly (149ms)
-			BuildScriptInfoCaches (53ms)
-			ResolveRequiredComponents (7ms)
-	FinalizeReload (3184ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (81ms)
-			ProcessInitializeOnLoadAttributes (2486ms)
-			ProcessInitializeOnLoadMethodAttributes (377ms)
-			AfterProcessingInitializeOnLoad (7ms)
-		AwakeInstancesAfterBackupRestoration (38ms)
-Default Renderer is missing, make sure there is a Renderer assigned as the default on the current Universal RP asset:EmberWatch3DURP
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
-UnityEngine.Debug:LogError (object,UnityEngine.Object)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:795)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:get_scriptableRendererData () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:936)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:get_defaultShader () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.DefaultResources.cs:117)
-UnityEngine.Rendering.GraphicsSettings:GetDefaultShader (UnityEngine.Rendering.DefaultShaderType)
-
-(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs Line: 795)
-
-Default Renderer is missing, make sure there is a Renderer assigned as the default on the current Universal RP asset:EmberWatch3DURP
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
-UnityEngine.Debug:LogError (object,UnityEngine.Object)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:795)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:get_scriptableRendererData () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:936)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:GetMaterial (UnityEngine.Rendering.Universal.DefaultMaterialType) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.DefaultResources.cs:25)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:get_defaultMaterial () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.DefaultResources.cs:54)
-UnityEngine.Rendering.GraphicsSettings:GetDefaultMaterial (UnityEngine.Rendering.DefaultMaterialType)
-
-(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs Line: 795)
-
-Default Renderer is missing, make sure there is a Renderer assigned as the default on the current Universal RP asset:EmberWatch3DURP
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
-UnityEngine.Debug:LogError (object,UnityEngine.Object)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:795)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:get_scriptableRendererData () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:936)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:get_defaultShader () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.DefaultResources.cs:117)
-UnityEngine.Rendering.GraphicsSettings:GetDefaultShader (UnityEngine.Rendering.DefaultShaderType)
-
-(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs Line: 795)
-
-Default Renderer is missing, make sure there is a Renderer assigned as the default on the current Universal RP asset:EmberWatch3DURP
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
-UnityEngine.Debug:LogError (object,UnityEngine.Object)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:795)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:get_scriptableRendererData () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:936)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:GetMaterial (UnityEngine.Rendering.Universal.DefaultMaterialType) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.DefaultResources.cs:25)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:get_defaultMaterial () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.DefaultResources.cs:54)
-UnityEngine.Rendering.GraphicsSettings:GetDefaultMaterial (UnityEngine.Rendering.DefaultMaterialType)
-
-(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs Line: 795)
-
-Starting new worker id: 0 with log in E:/小游戏/EmberWatch/Logs/AssetImportWorkerHW0.log
-[MODES] ModeService[none].Initialize
-[MODES] ModeService[none].LoadModes
-[MODES] Loading mode Default (0) for mode-current-id-EmberWatch
-<RI> Initializing input.
-Using Windows.Gaming.Input
-XInput1_3.dll not found. Trying XInput9_1_0.dll instead...
-<RI> Input initialized.
-Refreshing native plugins compatible for Editor in 6.00 ms, found 4 plugins.
-
-Asset Pipeline Refresh (id=a6ea4352c2d4e8a43a47aa4d4d37f20d): Total: 13.225 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
-	(Values over 0.05ms)
-	Summary:
-		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=4301 ms
-		Asset DB Callback time: managed=264 ms, native=3255 ms
-		Scripting: domain reloads=1, domain reload time=1225 ms, compile time=4119 ms, other=58 ms
-		Project Asset Count: scripts=1296, non-scripts=2244
-		Asset File Changes: new=0, changed=3, moved=0, deleted=0
-		Scan Filter Count: 0
-	InvokePackagesCallback: 21.583ms
-	ApplyChangesToAssetFolders: 0.572ms
-	Scan: 552.143ms
-	Collect global state as custom dependencies: 26.924ms
-	OnSourceAssetsModified: 1.538ms
-	CategorizeScriptCompilationAssets: 79.400ms
-	ProcessAssetsWithTransientArtifactChanges: 73.241ms
-	CategorizeAssets: 95.313ms
-	CompileScripts: 4119.336ms
-	ImportOutOfDateAssets: 3286.542ms (3204.560ms without children)
-		UnloadImportedAssets: 0.717ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.569ms
-		ImportSchedulerStart: 80.656ms
-	PostProcessAllAssets: 3454.866ms
-		VCAutoAddAssetPostprocess 3187.130ms
-		UnityScenesPostprocess 0.889ms
-		XRBuildSystem.XRAssetImported 0.848ms
-		PostProcessCallbackCreateDeferredMaterials 0.402ms
-		ShaderAssetModifiedCallback 0.277ms
-		Canvas.OnAllAssetImport 0.266ms
-		WindowTitlePostprocess 0.166ms
-		MonoPostProcessAllAssets: 263.721ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 37.482ms
-			AssetPostprocessor.OnPostprocessAllAssets 31.878ms
-			StyleCatalogPostProcessor.OnPostprocessAllAssets 19.963ms
-			AssetChangedListener.OnPostprocessAllAssets 16.939ms
-			BuilderAssetPostprocessor.OnPostprocessAllAssets 14.388ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 13.602ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 10.153ms
-			SpriteSlicePostprocessor.OnPostprocessAllAssets 6.024ms
-			PostProcessor.OnPostprocessAllAssets 5.685ms
-			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 5.225ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 4.546ms
-			UVCSAssetPostprocessor.OnPostprocessAllAssets 4.304ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 3.602ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 3.102ms
-			TextAssetPostProcessor.OnPostprocessAllAssets 2.984ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 2.749ms
-			TMPro_TexturePostProcessor.OnPostprocessAllAssets 2.736ms
-			SyncVS.PostprocessSyncProject 2.680ms
-			MaterialPostprocessor.OnPostprocessAllAssets 2.652ms
-			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 2.573ms
-			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 2.510ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 2.466ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 2.440ms
-			AssetProcessor.OnPostprocessAllAssets 2.083ms
-			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.960ms
-			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.324ms
-			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 1.322ms
-			AssetReloadNotifier.OnPostprocessAllAssets 0.943ms
-			AssetEvents.OnPostprocessAllAssets 0.646ms
-			SampleDependencyImporterPostProcessor.OnPostprocessAllAssets 0.608ms
-			ConfigAssetsTracker.OnPostprocessAllAssets 0.572ms
-			AudioMixerPostprocessor.OnPostprocessAllAssets 0.528ms
-			SpeedTreePostProcessor.OnPostprocessAllAssets 0.502ms
-			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.420ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.387ms
-			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.267ms
-			AudioContainerPostProcessor.OnPostprocessAllAssets 0.117ms
-	PostAssetChangesProfiler: 44.481ms
-	UnloadStreamsBegin: 2.920ms
-	PersistCurrentRevisions: 0.124ms
-	GenerateScriptTypeHashes: 2.661ms
-	GenerateScriptTypeSerializationHashes: 5.211ms
-	Untracked: 1459.742ms
-
-Application.AssetDatabase Initial Refresh End
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
-Scanning for USB devices : 6.904ms
-Initializing Unity extensions:
-Worker ready: AssetImportWorkerHW0 0
-Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6412 unused Assets / (3.5 MB). Loaded Objects now: 8002.
-Memory consumption went from 0.54 GB to 0.54 GB.
-Total: 300.103300 ms (FindLiveObjects: 0.564500 ms CreateObjectMapping: 1.939100 ms MarkObjects: 291.719300 ms  DeleteObjects: 5.709200 ms)
-
-[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
-[LAYOUT] About to save layout E:\小游戏\EmberWatch\UserSettings\Layouts\default-6000.dwlt
-[LAYOUT] About to save layout C:/Users/yb.li/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
-[MODES] ModeService[default].InitializeCurrentMode
-[MODES] ModeService[default].RaiseModeChanged(default, default)
-This project uses Input Manager, which is marked for deprecation. To manage input in your project, use the <a href="https://docs.unity3d.com/Packages/com.unity.inputsystem@latest">Input System package</a> instead.
-[Project] Loading completed in 23.581 seconds
-	Project init time: 				20.156 seconds
-		Template init time: 		0.000 seconds
-		Package Manager init time: 		0.683 seconds
-		Asset Database init time: 		0.522 seconds
-		Global illumination init time: 	0.012 seconds
-		Assemblies load time: 			1.403 seconds
-		Unity extensions init time: 	0.091 seconds
-		Asset Database refresh time: 	13.228 seconds
-	Scene opening time: 			2.914 seconds
-##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1787736092114,"processId":39184,"projectLoad":23.5805241,"projectInit":20.1559629,"templateInit":0.0,"packageManagerInit":0.6825584,"assetDatabaseInit":0.5224173,"globalIlluminationInit":0.012137,"assembliesLoad":1.4032469,"unityExtensionsInit":0.0908838,"assetDatabaseRefresh":13.2278719,"sceneOpening":2.9138465}
-##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1787736092114,"processId":39184,"editorVersion":"6000.5.9f1 (b57deb96f08d)","branch":"6000.5/staging","buildType":"Release","platform":"Windows"}
-Default Renderer is missing, make sure there is a Renderer assigned as the default on the current Universal RP asset:EmberWatch3DURP
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
-UnityEngine.Debug:LogError (object,UnityEngine.Object)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:795)
-UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline ()
-UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline (UnityEngine.Rendering.RenderPipelineAsset)
-UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal (UnityEngine.Rendering.RenderPipelineAsset,intptr,object,Unity.Collections.LowLevel.Unsafe.AtomicSafetyHandle)
-UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
-UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
-UnityEditor.GameView:OnGUI ()
-UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect)
-UnityEditor.DockArea:DrawView (UnityEngine.Rect)
-UnityEditor.DockArea:OldOnGUI ()
-UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
-UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
-UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
-UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
-UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,System.Nullable`1<UnityEngine.Rect>,UnityEngine.Vector2,single,bool,UnityEngine.UIElements.TextureSlotCount,bool,System.Exception&)
-UnityEngine.UIElements.UIR.RenderTreeManager:RenderSingleTree (UnityEngine.UIElements.UIR.RenderTree,UnityEngine.RenderTexture,UnityEngine.RectInt,UnityEngine.Rect)
-UnityEngine.UIElements.UIR.RenderTreeManager:RenderRootTree ()
-UnityEngine.UIElements.UIRRepaintUpdater:Render ()
-UnityEngine.UIElements.BaseVisualElementPanel:Render ()
-UnityEngine.UIElements.Panel:Render ()
-UnityEditor.UIElements.EditorEventDispatchUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.Event)
-UnityEditor.UIElements.DefaultWindowBackend:ProcessEvent (UnityEngine.Event)
-UnityEditor.GUIView:ProcessEvent (UnityEngine.EntityId,intptr,bool&)
-
-(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs Line: 795)
-
-Default Renderer is missing, make sure there is a Renderer assigned as the default on the current Universal RP asset:EmberWatch3DURP
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
-UnityEngine.Debug:LogError (object,UnityEngine.Object)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:795)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:get_scriptableRendererData () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:936)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:get_defaultShader () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.DefaultResources.cs:117)
-UnityEngine.Rendering.GraphicsSettings:GetDefaultShader (UnityEngine.Rendering.DefaultShaderType)
-UnityEditor.AssetDatabase:DeleteAsset (string)
-EmberWatch.EditorTools.EmberWatchSetup:SwitchTo3DRenderer (bool) (at Assets/Editor/EmberWatchSetup.cs:58)
-EmberWatch.EditorTools.EmberWatchSetup/<>c:<.cctor>b__3_0 () (at Assets/Editor/EmberWatchSetup.cs:38)
-UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
-
-(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs Line: 795)
-
-Default Renderer is missing, make sure there is a Renderer assigned as the default on the current Universal RP asset:EmberWatch3DURP
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
-UnityEngine.Debug:LogError (object,UnityEngine.Object)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:795)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:get_scriptableRendererData () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:936)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:GetMaterial (UnityEngine.Rendering.Universal.DefaultMaterialType) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.DefaultResources.cs:25)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:get_defaultMaterial () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.DefaultResources.cs:54)
-UnityEngine.Rendering.GraphicsSettings:GetDefaultMaterial (UnityEngine.Rendering.DefaultMaterialType)
-UnityEditor.AssetDatabase:DeleteAsset (string)
-EmberWatch.EditorTools.EmberWatchSetup:SwitchTo3DRenderer (bool) (at Assets/Editor/EmberWatchSetup.cs:58)
-EmberWatch.EditorTools.EmberWatchSetup/<>c:<.cctor>b__3_0 () (at Assets/Editor/EmberWatchSetup.cs:38)
-UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
-
-(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs Line: 795)
-
-Default Renderer is missing, make sure there is a Renderer assigned as the default on the current Universal RP asset:EmberWatch3DURP
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
-UnityEngine.Debug:LogError (object,UnityEngine.Object)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:795)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:get_scriptableRendererData () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:936)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:get_defaultShader () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.DefaultResources.cs:117)
-UnityEngine.Rendering.GraphicsSettings:GetDefaultShader (UnityEngine.Rendering.DefaultShaderType)
-UnityEditor.AssetDatabase:DeleteAsset (string)
-EmberWatch.EditorTools.EmberWatchSetup:SwitchTo3DRenderer (bool) (at Assets/Editor/EmberWatchSetup.cs:58)
-EmberWatch.EditorTools.EmberWatchSetup/<>c:<.cctor>b__3_0 () (at Assets/Editor/EmberWatchSetup.cs:38)
-UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
-
-(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs Line: 795)
-
-Default Renderer is missing, make sure there is a Renderer assigned as the default on the current Universal RP asset:EmberWatch3DURP
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
-UnityEngine.Debug:LogError (object,UnityEngine.Object)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:795)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:get_scriptableRendererData () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:936)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:GetMaterial (UnityEngine.Rendering.Universal.DefaultMaterialType) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.DefaultResources.cs:25)
-UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:get_defaultMaterial () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.DefaultResources.cs:54)
-UnityEngine.Rendering.GraphicsSettings:GetDefaultMaterial (UnityEngine.Rendering.DefaultMaterialType)
-UnityEditor.AssetDatabase:DeleteAsset (string)
-EmberWatch.EditorTools.EmberWatchSetup:SwitchTo3DRenderer (bool) (at Assets/Editor/EmberWatchSetup.cs:58)
-EmberWatch.EditorTools.EmberWatchSetup/<>c:<.cctor>b__3_0 () (at Assets/Editor/EmberWatchSetup.cs:38)
-UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
-
-(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs Line: 795)
-
-Asset Pipeline Refresh (id=7532746ab40865946856b551141d39d1): Total: 0.165 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-Importing 'GUID: a21a9533b89c3e14e8c123e63216bed6 - Path: Assets/Settings/EmberWatch3DRenderer.asset' with importer (NativeFormatImporter)
-Imported 'GUID: a21a9533b89c3e14e8c123e63216bed6' -> (Import Result ID: '17a244cabc6bb7f66da83f8ac9a6d9db') in 0.009 seconds [static dependencies only]. Details - ImportResultOutputID=3ba19c5fec146bacb4ad968613668775 DependenciesID=cf393f743ac7570064c00f03f039522c StaticDependenciesID=b6ffd5dec0af59c597c2f9fc570ec917 
-Asset Pipeline Refresh (id=72a51d8b3daaa9f438d613b552f78f2e): Total: 0.117 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-Importing 'GUID: a21a9533b89c3e14e8c123e63216bed6 - Path: Assets/Settings/EmberWatch3DRenderer.asset' with importer (NativeFormatImporter)
-Imported 'GUID: a21a9533b89c3e14e8c123e63216bed6' -> (Import Result ID: '17a244cabc6bb7f66da83f8ac9a6d9db') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=3ba19c5fec146bacb4ad968613668775 DependenciesID=cf393f743ac7570064c00f03f039522c StaticDependenciesID=b6ffd5dec0af59c597c2f9fc570ec917 
-Asset Pipeline Refresh (id=c3f1cea5295fe794dad3537bccb87c0c): Total: 0.056 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-Importing 'GUID: 7adf56b00ce6c4b449f20a0023488c7c - Path: Assets/Settings/EmberWatch3DURP.asset' with importer (NativeFormatImporter)
-Imported 'GUID: 7adf56b00ce6c4b449f20a0023488c7c' -> (Import Result ID: '94ab3f5d83456b28bd9d32c0f0cbe6e0') in 0.016 seconds [static dependencies only]. Details - ImportResultOutputID=cbd982a4d3d80c794d0a9b5bc954680e DependenciesID=a7cef6ef41383a6b755024395643c541 StaticDependenciesID=56738607e515cc6ad54b4bc117b9c096 
-Asset Pipeline Refresh (id=2b422ebee8e56c149b36ac2d9bfe72f5): Total: 0.131 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-Asset Pipeline Refresh (id=6a9db50f815a7554ebee5ff38a340027): Total: 0.011 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
-Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
-Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '480f0677cb055bc5525e59bcfda41742') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=7b12711da11c94ad897442b4820d3f7b DependenciesID=8d89a773fa517018c7cefc40a3d7e502 StaticDependenciesID=fb0f7bfb087383935ae0eae435c79796 
-Importing 'GUID: 00000000000000006100000000000000 - Path: ProjectSettings/GraphicsSettings.asset' with importer (LibraryAssetImporter)
-Imported 'GUID: 00000000000000006100000000000000' -> (Import Result ID: '5befb1f373ff3af27288aabd3e38257d') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f9600466f06a676b7a4f639f6629ea48 DependenciesID=e04a691929320765f7e163aead35ff0f StaticDependenciesID=e9a027de5a389aceef3a2333ebd4e772 
-Asset Pipeline Refresh (id=623ada6496fcadd48a865a27982248cc): Total: 0.179 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-[EmberWatch] ✓ 已切换到 3D URP 渲染器：Assets/Settings/EmberWatch3DURP.asset（渲染器数据已落盘：Assets/Settings/EmberWatch3DRenderer.asset）。按 Play 即可看见灰盒。
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-EmberWatch.EditorTools.EmberWatchSetup:SwitchTo3DRenderer (bool) (at Assets/Editor/EmberWatchSetup.cs:87)
-EmberWatch.EditorTools.EmberWatchSetup/<>c:<.cctor>b__3_0 () (at Assets/Editor/EmberWatchSetup.cs:38)
-UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
-
-(Filename: Assets/Editor/EmberWatchSetup.cs Line: 87)
-
-Start Indexing on Editor startup
-[Indexing] Starting Initial Indexing for Assets
-Created GICache directory at C:/Users/yb.li/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.079s, timestamps: [23.705 - 23.784]
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated access token: "87nVOBTr"... (expires: 2026-08-26T10:29:33Z)
-Starting new worker id: 1 with log in E:/小游戏/EmberWatch/Logs/AssetImportWorkerHW1.log
-[Worker0] Imported GUID: a21a9533b89c3e14e8c123e63216bed6 - Path: Assets/Settings/EmberWatch3DRenderer.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f7217ef6b473f3b3185d660a3afe1727') in 0.1212359 seconds
-[Worker0] Imported GUID: 20a42c0151e042c4c90e7984ba4d1868 - Path: Assets/Scripts/Data/LevelConfigFactory.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5a3eddedae2d6e59179518aad2270bbf') in 0.0292885 seconds
-[Worker0] Imported GUID: 4ced6a1d7cadea04a947bae7650b94db - Path: Assets/Editor/EmberWatchSetup.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4bf03bc5b6af818ff86bc19b824775b0') in 0.0140557 seconds
-[Worker0] Imported GUID: c42dc24fa1fa4d4449adbb97eb81ad1f - Path: Assets/Scripts/Core/GameManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f009c29501cd598b775c96faa1239d25') in 0.0146193 seconds
-[Licensing::Client] Successfully resolved entitlement details
-Worker ready: AssetImportWorkerHW1 1
-Reloading assemblies for play mode.
-Reloading assemblies after forced synchronous recompile.
-Begin MonoManager ReloadAssembly
-Refreshing native plugins compatible for Editor in 3.90 ms, found 4 plugins.
-Native extension for WindowsStandalone target not found
-ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
-[MODES] ModeService[none].Initialize
-[MODES] ModeService[none].LoadModes
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  3.924 seconds
-Domain Reload Profiling: 8172ms
-	BeginReloadAssembly (3838ms)
-		DisableScriptedObjects (120ms)
-		CreateAndSetChildDomain (3404ms)
-	RebuildCommonClasses (8ms)
-	RebuildNativeTypeToScriptingClass (13ms)
-	initialDomainReloadingComplete (127ms)
-	LoadAllAssembliesAndSetupDomain (262ms)
-		LoadAssemblies (292ms)
-		AnalyzeDomain (44ms)
-			TypeCache.Refresh (11ms)
-			ResolveRequiredComponents (21ms)
-	FinalizeReload (3925ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (143ms)
-			ProcessInitializeOnLoadAttributes (561ms)
-			ProcessInitializeOnLoadMethodAttributes (121ms)
-			AfterProcessingInitializeOnLoad (6ms)
-		AwakeInstancesAfterBackupRestoration (2555ms)
-No restricted APIs configured; Validation skipped.
-Checking 22 assemblies for restricted APIs found 0 usage(s) in 3 ms
-
-Asset Pipeline Refresh (id=8f71c6bdd377fa6488de5075a1b882b8): Total: 11.741 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
-	(Values over 0.05ms)
-	Summary:
-		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=4290 ms
-		Asset DB Callback time: managed=2505 ms, native=591 ms
-		Scripting: domain reloads=1, domain reload time=4350 ms, compile time=2 ms, other=0 ms
-		Project Asset Count: scripts=1296, non-scripts=2245
-		Asset File Changes: new=0, changed=0, moved=0, deleted=0
-		Scan Filter Count: 0
-	InvokePackagesCallback: 2.213ms
-	ApplyChangesToAssetFolders: 0.179ms
-	Collect global state as custom dependencies: 3.079ms
-	ProcessAssetsWithTransientArtifactChanges: 209.521ms
-	CategorizeAssets: 48.593ms
-	CompileScripts: 2.459ms
-	ImportOutOfDateAssets: 3974.106ms (3941.129ms without children)
-		CollectScriptTypesHashes: 1.758ms
-		ReloadNativeAssets: 0.981ms
-		UnloadImportedAssets: 3.381ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.613ms
-		ImportSchedulerStart: 27.968ms
-	PostProcessAllAssets: 3090.556ms
-		PostProcessCallbackCreateDeferredMaterials 52.357ms
-		AssemblyValidation.PostprocessAllAssets 35.421ms
-		RaytracingShaderImportPostprocess 8.650ms
-		ShaderAssetModifiedCallback 8.009ms
-		ComputeShaderImportPostprocess 7.126ms
-		SpeedTreeImporter.PostprocessAllAssets 6.610ms
-		LocalizationDatabase.AssetDatabasePostprocessCallback 2.971ms
-		BlockShaderImporter.PostprocessAllAssets 2.514ms
-		XRBuildSystem.XRAssetImported 0.641ms
-		MonoPostProcessAllAssets: 2502.729ms
-			UVCSAssetPostprocessor.OnPostprocessAllAssets 2009.785ms
-			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 150.361ms
-			AssetPostprocessor.OnPostprocessAllAssets 29.351ms
-			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 29.224ms
-			PostProcessor.OnPostprocessAllAssets 29.188ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 27.716ms
-			MaterialPostprocessor.OnPostprocessAllAssets 24.701ms
-			TextAssetPostProcessor.OnPostprocessAllAssets 17.464ms
-			SpriteSlicePostprocessor.OnPostprocessAllAssets 14.854ms
-			AssetChangedListener.OnPostprocessAllAssets 13.565ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 10.510ms
-			BuilderAssetPostprocessor.OnPostprocessAllAssets 8.412ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 4.438ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 4.099ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 3.992ms
-			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.514ms
-			SyncVS.PostprocessSyncProject 1.233ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.056ms
-			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.703ms
-			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.680ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.515ms
-			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.498ms
-			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.484ms
-			SpeedTreePostProcessor.OnPostprocessAllAssets 0.466ms
-			ConfigAssetsTracker.OnPostprocessAllAssets 0.388ms
-			AudioMixerPostprocessor.OnPostprocessAllAssets 0.277ms
-			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.272ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 0.264ms
-			SampleDependencyImporterPostProcessor.OnPostprocessAllAssets 0.262ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.261ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.260ms
-			AssetEvents.OnPostprocessAllAssets 0.228ms
-			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.137ms
-			AssetReloadNotifier.OnPostprocessAllAssets 0.129ms
-			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.102ms
-			AudioContainerPostProcessor.OnPostprocessAllAssets 0.065ms
-	PostAssetChangesProfiler: 5.366ms
-	GatherAllCurrentPrimaryImportResultRevisions: 0.265ms
-	UnloadStreamsBegin: 1.431ms
-	PersistCurrentRevisions: 0.142ms
-	GenerateScriptTypeHashes: 3.394ms
-	GenerateScriptTypeSerializationHashes: 5.887ms
-	Untracked: 4398.531ms
-
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            1.102 ms
-	Integration:            512.799 ms
-	Integration of assets:  0.004 ms
-	Thread Wait Time:       0.012 ms
-	Total Operation Time:   513.917 ms
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Client] Successfully resolved entitlement details
-TrimDiskCacheJob: Current cache size 0mb
-[EmberWatch] Render Pipeline: UniversalRenderPipelineAsset
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-EmberWatch.GameManager:LogRendererType () (at Assets/Scripts/Core/GameManager.cs:144)
-EmberWatch.GameManager:Start () (at Assets/Scripts/Core/GameManager.cs:66)
-
-(Filename: Assets/Scripts/Core/GameManager.cs Line: 144)
-
-[EmberWatch] 渲染器数据类型: UniversalRendererData （3D，MeshRenderer 应可见）
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-EmberWatch.GameManager:LogRendererType () (at Assets/Scripts/Core/GameManager.cs:157)
-EmberWatch.GameManager:Start () (at Assets/Scripts/Core/GameManager.cs:66)
-
-(Filename: Assets/Scripts/Core/GameManager.cs Line: 157)
-
-Unloading 18 Unused Serialized files (Serialized files now loaded: 0)
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            0.504 ms
-	Integration:            477.822 ms
-	Integration of assets:  0.002 ms
-	Thread Wait Time:       0.016 ms
-	Total Operation Time:   478.345 ms
-Unloading 5759 unused Assets / (7.9 MB). Loaded Objects now: 8481.
-Memory consumption went from 0.62 GB to 0.61 GB.
-Total: 43.355200 ms (FindLiveObjects: 0.696300 ms CreateObjectMapping: 3.782400 ms MarkObjects: 33.439000 ms  DeleteObjects: 5.434500 ms)
-
-[Licensing::Client] Successfully resolved entitlement details
-Reloading assemblies for play mode.
-Reloading assemblies after forced synchronous recompile.
-Begin MonoManager ReloadAssembly
-Refreshing native plugins compatible for Editor in 3.82 ms, found 4 plugins.
-Native extension for WindowsStandalone target not found
-ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
-[MODES] ModeService[none].Initialize
-[MODES] ModeService[none].LoadModes
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  3.729 seconds
-Domain Reload Profiling: 4873ms
-	BeginReloadAssembly (781ms)
-		DisableScriptedObjects (101ms)
-		CreateAndSetChildDomain (410ms)
-	RebuildCommonClasses (9ms)
-	RebuildNativeTypeToScriptingClass (14ms)
-	initialDomainReloadingComplete (89ms)
-	LoadAllAssembliesAndSetupDomain (251ms)
-		LoadAssemblies (252ms)
-		AnalyzeDomain (36ms)
-			TypeCache.Refresh (8ms)
-			ResolveRequiredComponents (23ms)
-	FinalizeReload (3730ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (92ms)
-			ProcessInitializeOnLoadAttributes (407ms)
-			ProcessInitializeOnLoadMethodAttributes (121ms)
-			AfterProcessingInitializeOnLoad (7ms)
-		AwakeInstancesAfterBackupRestoration (2524ms)
-
-Asset Pipeline Refresh (id=25b0b166a687de843817cafcf8625feb): Total: 5.233 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
-	(Values over 0.05ms)
-	Summary:
-		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=3913 ms
-		Asset DB Callback time: managed=29 ms, native=0 ms
-		Scripting: domain reloads=1, domain reload time=1286 ms, compile time=3 ms, other=0 ms
-		Project Asset Count: scripts=1296, non-scripts=2245
-		Asset File Changes: new=0, changed=0, moved=0, deleted=0
-		Scan Filter Count: 0
-	InvokePackagesCallback: 2.216ms
-	ApplyChangesToAssetFolders: 0.352ms
-	Collect global state as custom dependencies: 5.931ms
-	ProcessAssetsWithTransientArtifactChanges: 2.284ms
-	CategorizeAssets: 62.416ms
-	CompileScripts: 2.540ms
-	ImportOutOfDateAssets: 3778.758ms (3749.186ms without children)
-		CollectScriptTypesHashes: 1.101ms
-		ReloadNativeAssets: 1.309ms
-		UnloadImportedAssets: 0.295ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.632ms
-		ImportSchedulerStart: 27.297ms
-	PostProcessAllAssets: 29.474ms
-		MonoPostProcessAllAssets: 29.467ms
-			UVCSAssetPostprocessor.OnPostprocessAllAssets 2009.785ms
-			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 150.361ms
-			AssetPostprocessor.OnPostprocessAllAssets 29.351ms
-			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 29.224ms
-			PostProcessor.OnPostprocessAllAssets 29.188ms
-			MaterialPostprocessor.OnPostprocessAllAssets 24.701ms
-			TextAssetPostProcessor.OnPostprocessAllAssets 17.464ms
-			SpriteSlicePostprocessor.OnPostprocessAllAssets 14.854ms
-			AssetChangedListener.OnPostprocessAllAssets 13.565ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 9.744ms
-			BuilderAssetPostprocessor.OnPostprocessAllAssets 8.412ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.945ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.733ms
-			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.514ms
-			SyncVS.PostprocessSyncProject 1.205ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.809ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.791ms
-			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.703ms
-			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.680ms
-			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.498ms
-			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.484ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 0.477ms
-			SpeedTreePostProcessor.OnPostprocessAllAssets 0.466ms
-			ConfigAssetsTracker.OnPostprocessAllAssets 0.388ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.376ms
-			AudioMixerPostprocessor.OnPostprocessAllAssets 0.277ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.274ms
-			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.272ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.267ms
-			SampleDependencyImporterPostProcessor.OnPostprocessAllAssets 0.262ms
-			AssetEvents.OnPostprocessAllAssets 0.228ms
-			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.146ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.139ms
-			AssetReloadNotifier.OnPostprocessAllAssets 0.129ms
-			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.102ms
-			AudioContainerPostProcessor.OnPostprocessAllAssets 0.065ms
-	GatherAllCurrentPrimaryImportResultRevisions: 0.247ms
-	UnloadStreamsBegin: 1.504ms
-	PersistCurrentRevisions: 0.165ms
-	GenerateScriptTypeHashes: 3.291ms
-	GenerateScriptTypeSerializationHashes: 5.654ms
-	Untracked: 1340.259ms
-
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            0.811 ms
-	Integration:            546.000 ms
-	Integration of assets:  0.002 ms
-	Thread Wait Time:       0.025 ms
-	Total Operation Time:   546.838 ms
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Client] Successfully resolved entitlement details
-MonoPathRemapper: Attempts to remap: 142920; Successful remaps: 18824
-Serialized file version minimum: 23, current 23
-[LAYOUT] About to save layout E:\小游戏\EmberWatch\UserSettings\Layouts\default-6000.dwlt
-[LAYOUT] About to save layout C:/Users/yb.li/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
-Input System module state changed to: ShutdownInProgress.
-Input Polling Thread exited.
-Input System module state changed to: Shutdown.
-[Physics::Module] Cleanup current backend.
-[Physics::Module] Id: 0xf2b8ea05
-[Licensing::IpcConnector] LicenseClient-yb.li-6000.5.9-notifications channel disconnected successfully.
-[Licensing::IpcConnector] LicenseClient-yb.li-6000.5.9 channel disconnected successfully.
-Lingering sessions upon destruction of worker manager
-AcceleratorClientConnectionCallback - disconnected - :0
-Cleanup mono
-CodeReloadManager destroyed
-abort_threads: Failed aborting id: 000000000000513C, mono_thread_manage will ignore it
-
-abort_threads: Failed aborting id: 00000000000099DC, mono_thread_manage will ignore it
-
-abort_threads: Failed aborting id: 000000000000513C, mono_thread_manage will ignore it
-
-abort_threads: Failed aborting id: 00000000000099DC, mono_thread_manage will ignore it
-
-debugger-agent: Unable to listen on 3584
-Checking for leaked weakptr:
-  Found no leaked weakptrs.
-[Package Manager] Server process was shutdown
-##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1787736189479,"processId":39184,"allocatedMemory":51251213,"memoryLabels":[{"Default":219669},{"Permanent":15516},{"NewDelete":70481},{"Thread":4197560},{"Manager":819941},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":846720},{"Material":24},{"GfxDevice":55328},{"Animation":952},{"Audio":1256},{"FreeType":8},{"FontEngine":736},{"Physics":2146},{"Physics2D":16},{"Serialization":1752},{"Input":45280},{"JobScheduler":256},{"TextLib":57142},{"Mono":48},{"MonoCode":128},{"ScriptingNativeRuntime":1878900},{"BaseObject":1622248},{"Resource":1208},{"Renderer":3080},{"Transform":4685},{"File":1032},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":10274},{"StaticString":3808},{"Utility":2673426},{"Curl":48},{"PoolAlloc":2360},{"AI":80},{"TypeTree":14869},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7496},{"WebRequest":9482},{"VR":47114},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":33052836},{"Camera":17},{"Secure":6249},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":920},{"Hierarchy":1176},{"UIElements":201616},{"CoreStats":13688},{"Identifiers":6768},{"Gui":420},{"EditorUtility":270858},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4568894},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":35346},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":278},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3480},{"Windowing":456},{"TLS":79765},{"Licensing":888},{"AssetReference":32},{"IPCStream":32}]}
+Assets\Scripts\Core\GameManager.cs(191,80): error CS0234: The type or namespace name 'Renderer2DData' does not exist in the namespace 'UnityEngine.Rendering.Universal' (are you missing an assembly reference?)
+AssetDatabase: script compilation time: 2.680110s
+Total cache size 63460660
+Total cache size after purge 63460660, took 00:00:00.0995598
+Exiting without the bug reporter. Application will terminate with return code 0

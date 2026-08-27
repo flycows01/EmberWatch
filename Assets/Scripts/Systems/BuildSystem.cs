@@ -23,7 +23,7 @@ namespace EmberWatch
 
         public int NightStaminaLeft => nightStaminaLeft; // 供 UI 显示 D1 夜间闸门剩余次数
 
-        bool IsNight() => GameManager.Instance.phase == GamePhase.Night;
+        bool IsNight() => GameManager.Instance != null && GameManager.Instance.phase == GamePhase.Night;
 
         // 夜里是否允许建造该塔（Advanced 禁建，专注值耗尽禁建）
         public bool CanBuild(TowerData t)
@@ -38,10 +38,13 @@ namespace EmberWatch
         }
 
         // 当前造价（夜里 ×multiplier）
-        public List<ResourceAmount> CurrentCost(TowerData t)
+        public List<ResourceAmount> CurrentCost(TowerData t) => CostFor(t, IsNight(), cfg.nightBuildCostMultiplier);
+
+        // 造价计算（可单测：不依赖 GameManager 实例）。夜里 ×multiplier（D1 夜间建造 ×2）。
+        public static List<ResourceAmount> CostFor(TowerData t, bool isNight, float nightMultiplier = 2f)
         {
             var cost = new List<ResourceAmount>();
-            float m = IsNight() ? cfg.nightBuildCostMultiplier : 1f;
+            float m = isNight ? nightMultiplier : 1f;
             foreach (var c in t.cost)
                 cost.Add(new ResourceAmount { type = c.type, amount = Mathf.RoundToInt(c.amount * m) });
             return cost;
@@ -52,7 +55,7 @@ namespace EmberWatch
         {
             if (!CanBuild(t)) return false;
             var cost = CurrentCost(t);
-            if (!res.CanAfford(cost)) { GameManager.Instance.ui.FlashCannotAfford(); return false; }
+            if (!res.CanAfford(cost)) { GameManager.Instance?.ui?.FlashCannotAfford(); return false; }
 
             res.Spend(cost);
             if (IsNight()) nightStaminaLeft--;
@@ -63,8 +66,44 @@ namespace EmberWatch
             var tower = go.GetComponent<TowerBase>();
             if (tower != null) tower.data = t;
 
-            GameManager.Instance.ui.Refresh();
+            GameManager.Instance?.ui?.Refresh();
             return true;
+        }
+
+        /// <summary>
+        /// 预置塔（首关保底 · 真值源 §1.6）：免费在塔基上预建箭塔，不花玩家木材、不受昼夜/专注值闸门约束。
+        /// 仅在 LevelConfig.prebuiltTowersFree=true 时由 GameManager.StartLevel 调用（L1 专用；L2+ 为玩家点亮，不免费）。
+        /// 放置成功后点亮对应 TowerSlot，墙类不做阻挡注册（预置塔为箭塔）。
+        /// </summary>
+        public void PlacePrebuiltTowers(List<Vector2> slots, TowerData tower)
+        {
+            if (tower == null || slots == null) return;
+            foreach (var s in slots)
+            {
+                Vector3 pos = new Vector3(s.x, 0f, s.y);
+                var go = Instantiate(tower.prefab, pos, Quaternion.identity);
+                go.SetActive(true); // 模板是 inactive，必须激活否则不显示且不射击
+                var tb = go.GetComponent<TowerBase>();
+                if (tb != null) tb.data = tower;
+
+                var slot = NearestSlot(pos, 2f);
+                if (slot != null) slot.SetOccupied(tower);
+            }
+            GameManager.Instance?.ui?.Refresh();
+        }
+
+        static TowerSlot NearestSlot(Vector3 world, float radius)
+        {
+            TowerSlot best = null;
+            float bestD = radius * radius;
+            foreach (var s in FindObjectsByType<TowerSlot>())
+            {
+                Vector3 d = s.transform.position - world;
+                d.y = 0f;
+                float dd = d.sqrMagnitude;
+                if (dd <= bestD) { bestD = dd; best = s; }
+            }
+            return best;
         }
 
         Vector3 Snap(Vector3 p)

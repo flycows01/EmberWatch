@@ -21,5 +21,26 @@ namespace EmberWatch
             => blockers.Add(new Blocker { pos = pos, radius = radius });
 
         public static void Clear() => blockers.Clear();
+
+        /// <summary>
+        /// 避障推力（G4 占位 · 可单测）。返回 pos 处被所有阻挡物推离的合力向量（已置 y=0）。
+        /// 距离阻挡中心越近推力越大；超出 (radius+enemyRadius+margin) 不受影响（返回零向量）。
+        /// 与 Enemy.ComputeAvoidance 同算法，抽出为静态方法以便 EditMode 单测（架构 §5 #10）。
+        /// </summary>
+        public static Vector3 PushAway(Vector3 pos, float enemyRadius = 0.6f, float margin = 0.5f)
+        {
+            Vector3 a = Vector3.zero;
+            for (int i = 0; i < blockers.Count; i++)
+            {
+                var b = blockers[i];
+                Vector3 away = pos - b.pos;
+                away.y = 0f;
+                float d = away.magnitude;
+                float infl = b.radius + enemyRadius + margin;
+                if (d < infl && d > 0.0001f)
+                    a += (away / d) * ((infl - d) / infl);
+            }
+            return a;
+        }
     }
 }

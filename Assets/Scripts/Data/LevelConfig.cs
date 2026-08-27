@@ -48,6 +48,9 @@ namespace EmberWatch
         public List<Vector2> prebuiltTowerSlots = new List<Vector2>();              // 预置塔基 XZ 位置
         public List<ResourceNodeSpec> resourceNodes = new List<ResourceNodeSpec>(); // 采集点
 
+        [Header("预置塔（首关保底 · 真值源 §1.6）")]
+        public bool prebuiltTowersFree = false;   // true=L1：开局免费预建箭塔（不花玩家木材）；L2+ 为玩家点亮（false）
+
         [Header("可建造塔（P0-1；白天/夜晚规则见 BuildSystem.CanBuild · D1）")]
         public List<TowerData> buildableTowers = new List<TowerData>();             // 建造菜单数据
     }

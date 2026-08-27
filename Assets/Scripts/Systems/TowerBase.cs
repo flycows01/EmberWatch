@@ -23,7 +23,7 @@ namespace EmberWatch
                 bool hit = false;
                 foreach (var e in GameManager.Instance.waveManager.activeEnemies)
                 {
-                    if (e == null) continue;
+                    if (e == null || e.dead) continue;
                     if (!data.targetsFlying && e.data.isFlying) continue;
                     if (Vector3.Distance(transform.position, e.transform.position) <= data.range)
                     {
@@ -50,7 +50,7 @@ namespace EmberWatch
             float bestDist = data.range;
             foreach (var e in GameManager.Instance.waveManager.activeEnemies)
             {
-                if (e == null) continue;
+                if (e == null || e.dead) continue;
                 if (!data.targetsFlying && e.data.isFlying) continue;
                 float d = Vector3.Distance(transform.position, e.transform.position);
                 if (d <= bestDist) { bestDist = d; best = e; }

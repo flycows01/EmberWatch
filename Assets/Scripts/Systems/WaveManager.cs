@@ -54,6 +54,12 @@ namespace EmberWatch
             activeEnemies.Add(e);
         }
 
+        /// <summary>裁剪已死/已销毁的敌人引用，避免塔 Targeting/AoE 访问失效对象（建造陷阱卡死的根因）。</summary>
+        public void PruneDead()
+        {
+            activeEnemies.RemoveAll(e => e == null || e.dead);
+        }
+
         Vector3 PathStart(int idx) => (idx == 1 && cfg.pathB.Count > 0) ? ToV3(cfg.pathB[0]) : ToV3(cfg.pathA[0]);
 
         List<Vector3> PathPoints(int idx)
@@ -67,5 +73,11 @@ namespace EmberWatch
         Vector3 ToV3(Vector2 v) => new Vector3(v.x, 1f, v.y);
 
         public bool AllWavesCleared => !running && wavesDone >= cfg.waves.Count;
+
+        /// <summary>已清波次（供 HUD 状态行显示进度）。</summary>
+        public int WavesCleared => wavesDone;
+
+        /// <summary>总波次（供 HUD 状态行显示进度）。</summary>
+        public int TotalWaves => cfg != null && cfg.waves != null ? cfg.waves.Count : 0;
     }
 }

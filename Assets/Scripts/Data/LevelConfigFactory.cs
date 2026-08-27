@@ -11,19 +11,32 @@ namespace EmberWatch
     /// </summary>
     public static class LevelConfigFactory
     {
+        /// <summary>
+        /// 灰盒快进开关（默认开）。开：昼12/黄昏10/夜60、波间隔20/20，便于管线自测与手速验证循环；
+        /// 关：对齐《数值真值源声明》正式值（昼180/黄昏25/夜240、波间隔60/45）。
+        /// 注意：核心 HP 恒为派生值（见 §2.7 公式），与快慢进无关；真值源声明"快进值跑出的节奏/经济结论无效"。
+        /// </summary>
+        public static bool useFastForward = true;
+
         public static LevelConfig BuildL1()
         {
             var cfg = ScriptableObject.CreateInstance<LevelConfig>();
             cfg.levelName = "L1 河畔营地（示例）";
-            cfg.dayDuration = 12f;      // 灰盒快进：正式 180s（见《数值平衡表》）
-            cfg.duskDuration = 10f;     // 灰盒快进：正式 25s
-            cfg.nightDuration = 60f;    // 灰盒快进：正式 240s；此处缩短以便快速验证夜晚波次
-            cfg.coreHP = 1000;
+            // 阶段时长：快进 / 正式双档（真值源 §1.1/§1.2）
+            if (useFastForward)
+            {
+                cfg.dayDuration = 12f; cfg.duskDuration = 10f; cfg.nightDuration = 60f;
+            }
+            else
+            {
+                cfg.dayDuration = 180f; cfg.duskDuration = 25f; cfg.nightDuration = 240f; // 真值源锁定（框架表）
+            }
             cfg.playerMaxHP = 100;
             cfg.safeAnchorRadius = 8f;
             cfg.startWood = 60; cfg.startStone = 30; cfg.startFiber = 36; cfg.startFood = 24; cfg.startScrap = 12;
             cfg.nightBuildAllowed = true; cfg.nightBuildCostMultiplier = 2f; cfg.nightBuildStamina = 3;
             cfg.hasCold = false;
+            cfg.prebuiltTowersFree = true; // 真值源 §1.6：首关保底，开局免费预建 3 箭塔
 
             // P0 第 1 步：场景物件（仅视觉占位，不接交互；第 2/3 步接入建造/采集）
             // 3 个预置塔基（核心 8m 半径外）：主路拦截 + 双侧侧翼 → 交叉火力覆盖兽道入口
@@ -36,8 +49,8 @@ namespace EmberWatch
             // 6 个采集点：白天探索目标；废铁稀缺放在路径北侧难达点 → 逼出"废铁强制取舍"（D2）
             cfg.resourceNodes = new List<ResourceNodeSpec>
             {
-                new ResourceNodeSpec { type = ResourceType.Wood,  position = new Vector2(-12, 14), amount = 20 },
-                new ResourceNodeSpec { type = ResourceType.Wood,  position = new Vector2(-18,  8), amount = 20 },
+                new ResourceNodeSpec { type = ResourceType.Wood,  position = new Vector2(-12, 14), amount = 30, gatherRadius = 2.5f },
+                new ResourceNodeSpec { type = ResourceType.Wood,  position = new Vector2(-18,  8), amount = 30, gatherRadius = 2.5f },
                 new ResourceNodeSpec { type = ResourceType.Stone, position = new Vector2( 10, 12), amount = 15 },
                 new ResourceNodeSpec { type = ResourceType.Fiber, position = new Vector2(  8, 24), amount = 12 },
                 new ResourceNodeSpec { type = ResourceType.Food,  position = new Vector2( 12, 22), amount =  8 },
@@ -55,8 +68,11 @@ namespace EmberWatch
             var wolf = MakeEnemy("野狼", 40, 8, 3f, false, Color.gray);
             var zombie = MakeEnemy("腐尸", 60, 6, 2f, false, new Color(0.5f, 0.9f, 0.4f));
 
-            var w1 = new Wave { groups = new List<SpawnGroup> { Grp(wolf, 4, 0.8f) }, delayAfter = 20f, pathIndex = 0 };
-            var w2 = new Wave { groups = new List<SpawnGroup> { Grp(wolf, 6, 0.7f), Grp(zombie, 2, 1.0f) }, delayAfter = 20f, pathIndex = 0 };
+            // 波间隔：快进 / 正式双档（真值源 §1.4：W2=60s / W3=45s）
+            float w2Gap = useFastForward ? 20f : 60f;
+            float w3Gap = useFastForward ? 20f : 45f;
+            var w1 = new Wave { groups = new List<SpawnGroup> { Grp(wolf, 4, 0.8f) }, delayAfter = w2Gap, pathIndex = 0 };
+            var w2 = new Wave { groups = new List<SpawnGroup> { Grp(wolf, 6, 0.7f), Grp(zombie, 2, 1.0f) }, delayAfter = w3Gap, pathIndex = 0 };
             var w3 = new Wave { groups = new List<SpawnGroup> { Grp(zombie, 8, 0.6f) }, delayAfter = 0f, pathIndex = 0 };
             cfg.waves = new List<Wave> { w1, w2, w3 };
 
@@ -77,7 +93,26 @@ namespace EmberWatch
                     isTrap: true),
             };
 
+            // 核心 HP = 派生（真值源 §2.1/§2.7）：ceil(Σ波次敌数×敌种damage × SAFETY)，SAFETY=1.0。
+            // L1 = ceil((狼10×8 + 尸10×6)×1.0) = 140（全漏精确必败）。禁止硬编码 1000。
+            cfg.coreHP = ComputeDerivedCoreHP(cfg);
+
             return cfg;
+        }
+
+        /// <summary>
+        /// 派生核心 HP（真值源 §2.7 公式）。L1 波次总伤 = 4×8 + (6×8+2×6) + 8×6 = 140 → 核心 140。
+        /// 核心突破伤害 = 敌种 per-type damage（拒绝统一 50，见 §1.3）。
+        /// </summary>
+        public static int ComputeDerivedCoreHP(LevelConfig cfg)
+        {
+            if (cfg == null || cfg.waves == null) return 1;
+            float total = 0f;
+            foreach (var wave in cfg.waves)
+                foreach (var g in wave.groups)
+                    if (g.enemy != null) total += g.count * g.enemy.damage;
+            const float SAFETY = 1.0f; // 全漏精确必败
+            return Mathf.Max(1, Mathf.CeilToInt(total * SAFETY));
         }
 
         static EnemyData MakeEnemy(string name, int hp, int dmg, float spd, bool flying, Color col)

@@ -19,6 +19,7 @@ namespace EmberWatch
         List<Vector3> path;
         int idx;
         float currentHp;
+        public bool dead;          // 标记已死：塔 Targeting/AoE 跳过，避免访问已 Destroy 的物体抛出 MissingReferenceException
 
         // --- G3 占位参数（待 S2-1 规格回填）---
         const float ContactRange = 1.8f;     // 接触判定半径
@@ -41,6 +42,7 @@ namespace EmberWatch
             path = p;
             idx = 0;
             currentHp = d.hp;
+            dead = false;
             _winding = false;
             _windT = 0f;
             _lastCoreDist = float.MaxValue;
@@ -49,6 +51,7 @@ namespace EmberWatch
 
         void Update()
         {
+            if (dead) return;
             if (path == null || path.Count == 0) return;
 
             Vector3 target = (idx < path.Count) ? path[idx] : GameManager.Instance.coreTransform.position;
@@ -59,7 +62,7 @@ namespace EmberWatch
 
             // --- G4 占位：局部避障（绕开阻挡墙）---
             bool ignoreBlock = _noProg > StuckTimeout;   // 安全网：卡太久就穿墙突进
-            Vector3 avoid = ignoreBlock ? Vector3.zero : ComputeAvoidance(transform.position);
+            Vector3 avoid = ignoreBlock ? Vector3.zero : BlockerRegistry.PushAway(transform.position, EnemyRadius, 0.5f);
             Vector3 desired = dist > 0.0001f ? toTarget / dist : Vector3.zero;
             Vector3 steer = desired + avoid * AvoidWeight;
             if (steer.sqrMagnitude > 0.0001f) steer.Normalize();
@@ -77,22 +80,6 @@ namespace EmberWatch
 
             UpdateProgress();
             UpdatePlayerAttack();
-        }
-
-        Vector3 ComputeAvoidance(Vector3 pos)
-        {
-            Vector3 a = Vector3.zero;
-            for (int i = 0; i < BlockerRegistry.blockers.Count; i++)
-            {
-                var b = BlockerRegistry.blockers[i];
-                Vector3 away = pos - b.pos;
-                away.y = 0f;
-                float d = away.magnitude;
-                float infl = b.radius + EnemyRadius + 0.5f;
-                if (d < infl && d > 0.0001f)
-                    a += (away / d) * ((infl - d) / infl);
-            }
-            return a;
         }
 
         // 无进展计时（防止被墙永久卡死 → 夜晚无法结束）
@@ -128,14 +115,16 @@ namespace EmberWatch
 
         void ReachCore()
         {
+            dead = true;
             GameManager.Instance.DamageCore(data.damage);
             Destroy(gameObject);
         }
 
         public void TakeDamage(int dmg)
         {
+            if (dead) return;
             currentHp -= dmg;
-            if (currentHp <= 0) Destroy(gameObject);
+            if (currentHp <= 0) { dead = true; Destroy(gameObject); }
         }
     }
 }

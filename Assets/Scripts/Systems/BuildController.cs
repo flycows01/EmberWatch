@@ -17,6 +17,14 @@ namespace EmberWatch
 
         GameManager GM => GameManager.Instance;
 
+        /// <summary>当前选中塔的 0 基索引（供 HUD / 建造预览读取）。</summary>
+        public int SelectedIndex => _selected;
+
+        /// <summary>当前选中塔数据（供建造预览计算造价/射程）。</summary>
+        public TowerData SelectedTower
+            => (GM?.level?.buildableTowers != null && _selected >= 0 && _selected < GM.level.buildableTowers.Count)
+                ? GM.level.buildableTowers[_selected] : null;
+
         /// <summary>由 UI / 输入选塔（0 基索引）。</summary>
         public void SelectTower(int index)
         {
@@ -71,7 +79,7 @@ namespace EmberWatch
             GM.ui?.RefreshBuildMenu(_selected, GM.isBuildMode);
         }
 
-        static TowerSlot NearestFreeSlot(Vector3 world, float radius)
+        public static TowerSlot NearestFreeSlot(Vector3 world, float radius)
         {
             TowerSlot best = null;
             float bestD = radius * radius;

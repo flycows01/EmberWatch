@@ -209,6 +209,11 @@ namespace EmberWatch
 
             SpawnEnvironment(); // P0 第 1 步：场景物件（塔基 + 采集点视觉占位）
 
+            // 首关保底（真值源 §1.6）：L1 开局免费预建 3 箭塔到塔基，玩家无需花费即拥有基础防线。
+            // L2+ 的 prebuiltTowersFree=false → 塔基需玩家自行点亮（花费木材），不免费。
+            if (cfg.prebuiltTowersFree && cfg.buildableTowers != null && cfg.buildableTowers.Count > 0)
+                buildSystem.PlacePrebuiltTowers(cfg.prebuiltTowerSlots, cfg.buildableTowers[0]);
+
             EnterPhase(GamePhase.Dawn);
         }
 
@@ -228,10 +233,12 @@ namespace EmberWatch
                 case GamePhase.Dusk:
                     phaseTimer = level.duskDuration;
                     ui.ShowPhase("黄昏 · 预警布防");
+                    ui.ShowWarning("⚠ 北边烟动了……它们来了（风信预警）"); // 布景图例 S2-5 黄昏预告
                     break;
                 case GamePhase.Night:
                     phaseTimer = level.nightDuration;
                     ui.ShowPhase("夜晚 · 御敌");
+                    ui.ShowWarning(""); // 预警演出结束，进入实战
                     waveManager.StartNight(level);
                     break;
                 case GamePhase.Victory:
@@ -250,6 +257,7 @@ namespace EmberWatch
 
             phaseTimer -= Time.deltaTime;
             input?.PollFrame(); // 每帧顶部已无更早时机；此处紧邻消费前再保底快照一次
+            waveManager?.PruneDead(); // 每帧裁剪死敌引用，避免塔（尤其陷阱 AoE）访问已销毁对象
             ui.UpdatePhase(phase, Mathf.Max(0f, phaseTimer));
 
             if (phase == GamePhase.Dawn && phaseTimer <= 0) EnterPhase(GamePhase.Day);
@@ -270,7 +278,7 @@ namespace EmberWatch
         // 保证场景存在 EventSystem，使 UIManager 的建造/采集按钮（PC 鼠标 / 移动端触控）可点击。
         void EnsureEventSystem()
         {
-            if (FindObjectOfType<EventSystem>() != null) return;
+            if (FindAnyObjectByType<EventSystem>() != null) return;
             var go = new GameObject("EventSystem");
             go.AddComponent<EventSystem>();
             go.AddComponent<StandaloneInputModule>();
