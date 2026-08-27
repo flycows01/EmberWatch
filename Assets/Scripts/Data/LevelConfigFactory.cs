@@ -60,6 +60,23 @@ namespace EmberWatch
             var w3 = new Wave { groups = new List<SpawnGroup> { Grp(zombie, 8, 0.6f) }, delayAfter = 0f, pathIndex = 0 };
             cfg.waves = new List<Wave> { w1, w2, w3 };
 
+            // P0-1：可建造三件套（箭塔 / 木桩墙 / 陷阱）。数值为 [PLACEHOLDER]，待 P1 playtest 回填《数值平衡表 C》。
+            // 三件均 Basic 档 → 白天自由建、夜里也可补建（受 D1 ×2 + 专注值闸门约束）。
+            cfg.buildableTowers = new List<TowerData>
+            {
+                MakeTower("箭塔", BuildTier.Basic, RA(ResourceType.Wood, 30),
+                    dmg: 15, range: 8f, fireRate: 1f, targetsFlying: false,
+                    col: new Color(0.30f, 0.70f, 0.95f)),
+                MakeTower("木桩墙", BuildTier.Basic, RA(ResourceType.Wood, 10),
+                    dmg: 0, range: 0f, fireRate: 0f, targetsFlying: false,
+                    col: new Color(0.45f, 0.32f, 0.20f),
+                    isBlocker: true, blockRadius: 0.9f),
+                MakeTower("陷阱", BuildTier.Basic, RA(ResourceType.Fiber, 12),
+                    dmg: 10, range: 2.5f, fireRate: 0.5f, targetsFlying: false,
+                    col: new Color(0.80f, 0.30f, 0.30f),
+                    isTrap: true),
+            };
+
             return cfg;
         }
 
@@ -88,7 +105,8 @@ namespace EmberWatch
 
         // P0-1：塔数据工厂（同 MakeEnemy 程序化模板，避免手动创建资产）
         static TowerData MakeTower(string name, BuildTier tier, List<ResourceAmount> cost,
-            int dmg, float range, float fireRate, bool targetsFlying, Color col)
+            int dmg, float range, float fireRate, bool targetsFlying, Color col,
+            bool isBlocker = false, float blockRadius = 0.9f, bool isTrap = false)
         {
             var data = ScriptableObject.CreateInstance<TowerData>();
             data.towerName = name;
@@ -98,6 +116,9 @@ namespace EmberWatch
             data.range = range;         // [PLACEHOLDER]
             data.fireRate = fireRate;   // [PLACEHOLDER]
             data.targetsFlying = targetsFlying;
+            data.isBlocker = isBlocker; // G4 占位：木桩墙=阻挡
+            data.blockRadius = blockRadius;
+            data.isTrap = isTrap;       // S2-4 占位：陷阱=范围伤害
             var go = new GameObject(name);
             var mesh = new GameObject("TowerMesh");
             mesh.transform.SetParent(go.transform, false);
@@ -108,6 +129,10 @@ namespace EmberWatch
             data.prefab = go;
             return data;
         }
+
+        // 单资源花费助手（灰盒阶段每塔用单一主材）
+        static List<ResourceAmount> RA(ResourceType t, int a)
+            => new List<ResourceAmount> { new ResourceAmount { type = t, amount = a } };
 
         static SpawnGroup Grp(EnemyData e, int count, float spacing)
         {

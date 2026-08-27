@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>余烬守望 · 美术效果图例总览 v1.0</title>
+<style>
+  :root{
+    --bg:#f5f1ea; --panel:#fffaf2; --ink:#2a2520; --ink-soft:#6a5f54;
+    --line:#d9cfc0; --line-soft:#ebe2d4;
+    --warm:#e8853d; --warm-soft:#ff9a3c;
+    --brown:#4a3628; --cyan:#3fd8d8;
+    --accent:#a8552c; --good:#5a7a5f; --warn:#a8552c;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.6}
+  .container{max-width:1240px;margin:0 auto;padding:32px 28px 80px}
+  /* Header */
+  .hero{background:linear-gradient(135deg,#2a2520 0%,#4a3628 60%,#a8552c 100%);color:#f5f1ea;padding:36px 32px;border-radius:14px;margin-bottom:32px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-40px;top:-40px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(255,154,60,.45),transparent 65%)}
+  .hero h1{margin:0 0 6px;font-size:30px;letter-spacing:2px;font-weight:700}
+  .hero .sub{font-size:14px;opacity:.85;margin-bottom:18px}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;opacity:.9}
+  .hero .meta span{background:rgba(255,255,255,.12);padding:4px 10px;border-radius:20px}
+  /* Nav */
+  .nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+  .nav a{color:var(--ink-soft);text-decoration:none;font-size:13px;padding:4px 10px;border-radius:6px;transition:.15s}
+  .nav a:hover{background:var(--warm);color:#fff}
+  /* Section */
+  section{margin-bottom:42px}
+  h2{font-size:22px;margin:0 0 4px;color:var(--ink);border-left:4px solid var(--warm);padding-left:12px}
+  h2 .num{display:inline-block;background:var(--warm);color:#fff;width:28px;height:28px;border-radius:50%;font-size:14px;line-height:28px;text-align:center;margin-right:8px;font-weight:600}
+  h3{font-size:16px;margin:18px 0 10px;color:var(--ink)}
+  .sec-desc{color:var(--ink-soft);font-size:13.5px;margin:0 0 18px}
+  /* Grid */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:20px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:.2s}
+  .card:hover{box-shadow:0 8px 24px rgba(74,54,40,.12);transform:translateY(-2px)}
+  .card .img-wrap{position:relative;background:#e8dfd0;aspect-ratio:4/3;overflow:hidden}
+  .card.tall .img-wrap{aspect-ratio:3/2}
+  .card .img-wrap img{width:100%;height:100%;object-fit:cover;display:block}
+  .card .body{padding:14px 16px 16px;flex:1;display:flex;flex-direction:column}
+  .card .tag{display:inline-block;background:var(--warm);color:#fff;font-size:11px;padding:2px 8px;border-radius:10px;margin-bottom:6px;align-self:flex-start;letter-spacing:.5px}
+  .card h4{margin:0 0 6px;font-size:15.5px;color:var(--ink)}
+  .card .specs{font-size:12.5px;color:var(--ink-soft);margin:0 0 8px}
+  .card ul{margin:0;padding-left:18px;font-size:12.8px;color:var(--ink-soft)}
+  .card ul li{margin-bottom:3px}
+  .card .palette{display:flex;gap:5px;margin-top:8px}
+  .card .palette .sw{width:22px;height:22px;border-radius:5px;border:1px solid var(--line-soft);position:relative}
+  .card .palette .sw::after{content:attr(data-hex);position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);font-size:9px;color:var(--ink-soft);font-family:"SF Mono","Consolas",monospace;white-space:nowrap}
+  /* Art direction panel */
+  .dir{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:24px}
+  .dir-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+  .dir-item h4{margin:0 0 6px;font-size:13px;color:var(--warm);font-weight:600;letter-spacing:.3px}
+  .dir-item p{margin:0;font-size:13px;color:var(--ink);line-height:1.55}
+  .rule-list{margin:8px 0 0;padding-left:18px;font-size:13px}
+  .rule-list li{margin-bottom:3px}
+  /* Palette table */
+  .palette-tbl{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:13px}
+  .palette-tbl th,.palette-tbl td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line-soft)}
+  .palette-tbl th{background:#ede4d4;color:var(--ink-soft);font-weight:600;font-size:12.5px}
+  .palette-tbl tr:last-child td{border-bottom:none}
+  .palette-tbl .level{font-weight:600;color:var(--ink)}
+  .palette-tbl .sw-row{display:flex;gap:6px;align-items:center}
+  .palette-tbl .sw{width:18px;height:18px;border-radius:4px;border:1px solid var(--line-soft);display:inline-block}
+  .palette-tbl .hex{font-family:"SF Mono","Consolas",monospace;font-size:11.5px;color:var(--ink-soft)}
+  /* Checklist */
+  .check{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 24px}
+  .check h3{margin:0 0 8px;font-size:14px;color:var(--ink)}
+  .check ul{margin:0;padding-left:0;list-style:none}
+  .check li{padding:5px 0 5px 28px;position:relative;font-size:13px;color:var(--ink-soft);border-bottom:1px dashed var(--line-soft)}
+  .check li:last-child{border-bottom:none}
+  .check li::before{content:"☐";position:absolute;left:6px;top:5px;color:var(--warm);font-size:16px;line-height:1}
+  .check li strong{color:var(--ink);font-weight:600}
+  /* Footer */
+  footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--ink-soft);font-size:12px;text-align:center}
+  /* Responsive */
+  @media (max-width:640px){.hero{padding:24px 20px}.hero h1{font-size:22px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- ============== HEADER ============== -->
+  <div class="hero">
+    <h1>余烬守望 · 美术效果图例总览</h1>
+    <div class="sub">Ember Watch · Art Concept Gallery v1.0 ｜ Technical Artist Deliverable</div>
+    <div class="meta">
+      <span>视角：Top-down 2D（俯视 45°）</span>
+      <span>风格：扁平 / 低饱和荒野手绘</span>
+      <span>PPU：64px = 1m</span>
+      <span>图例：13 张</span>
+      <span>关联：美术规格书 v1.0 + 美术约束补丁 v1.0 + 世界观 v1.0</span>
+    </div>
+  </div>
+
+  <!-- ============== NAV ============== -->
+  <nav class="nav">
+    <a href="#dir">美术方向</a>
+    <a href="#palette">色板速查</a>
+    <a href="#char">人物图例</a>
+    <a href="#props">道具图例</a>
+    <a href="#levels">关卡布景</a>
+    <a href="#budget">资产预算</a>
+    <a href="#check">验收对照</a>
+  </nav>
+
+  <!-- ============== 1. ART DIRECTION ============== -->
+  <section id="dir">
+    <h2><span class="num">1</span>美术方向（Art Direction Brief）</h2>
+    <p class="sec-desc">技术美术自上而下贯通的"风格锚点"。所有外包 / 程序占位 / 后续调色以此为准。</p>
+
+    <div class="dir">
+      <div class="dir-grid">
+        <div class="dir-item">
+          <h4>视角与镜头</h4>
+          <p>Top-down 2D，摄像机俯视约 45°，看向 XZ 战场。资产以 isometric-free 风格绘制，留给摄影机自由旋转余量。</p>
+        </div>
+        <div class="dir-item">
+          <h4>风格基调</h4>
+          <p>扁平 + 低饱和「荒野手绘」质感。强调<strong>剪影可读性</strong> > 写实；任何决策若损害"敌人可见 / 路径可读 / 资源可辨"一律否决。</p>
+        </div>
+        <div class="dir-item">
+          <h4>尺度与 PPU</h4>
+          <p>玩家 ≈1m；角色 64/128px；塔 128/256px；瓦片 32/64px 对齐。<strong>全关统一 64px = 1m</strong>，禁止跨关缩放漂移。</p>
+        </div>
+        <div class="dir-item">
+          <h4>玩家可读性（A1 补丁）</h4>
+          <p>玩家守望者：独特色相 <strong>青橙双色边</strong>（cyan #3FD8D8 + orange #E8853D），保证冷蓝背景中 3 秒内可定位。营火为<strong>纯暖橙</strong>（无青色成分），二者不混。</p>
+        </div>
+        <div class="dir-item">
+          <h4>色盲可达性（A3 补丁）</h4>
+          <p>危险 / 安全<strong>不靠颜色独判</strong>，一律形状+图标双编码：危险=红+⚠三角；安全=暖光+圆环描边。剪影形状优先于颜色。</p>
+        </div>
+        <div class="dir-item">
+          <h4>威胁预告（A4 补丁）</h4>
+          <p>所有敌人攻击 / 来袭<strong>前摇 0.5–0.8s</strong>，美术须交付对应特效占位：抬臂、鼓腮、崖顶阴影、水面气泡、雪幕涌动。</p>
+        </div>
+        <div class="dir-item">
+          <h4>第一原则</h4>
+          <p>可读性 > 写实。关键路径亮度 > 可选路径；出口 / 资源点用暖色高光对比环境；死路必须用冷色 / 封闭几何，杜绝"像出口的死路"。</p>
+        </div>
+        <div class="dir-item">
+          <h4>交付节奏（A5 补丁）</h4>
+          <p>每关交付 mood board 3–5 张；玩家 / 敌人先出<strong>灰度剪影稿</strong>确认可读性再上色，避免返工；先灰盒占位（纯色块）供程序联调，再交精稿。</p>
+        </div>
+      </div>
+
+      <h3>硬规则清单（违反即打回）</h3>
+      <ul class="rule-list">
+        <li>关键路径 / 出口：亮度高于环境 30%+，暖色高光；资源点：脉冲暖光 + 图标，3 秒内可辨。</li>
+        <li>HUD 在高压粒子（雪 / 毒雾）下对比度 ≥ 4.5:1，并加描边。</li>
+        <li>每关 ≥ 3 处可推断"发生过什么"的叙事道具（详见关卡卡牌）。</li>
+        <li>角色 pivot 居中脚底；命名 &lt;类别&gt;_&lt;名称&gt;_&lt;状态&gt;@&lt;帧数&gt;（如 <code>enemy_wolf_run@6</code>）。</li>
+        <li>交付时同步给源文件（.aseprite / .psd）+ 主色 hex，便于统一改色。</li>
+        <li>几何锁定（§8 规格书）：营火 8m 半径、敌人路径中线 / 宽度、汇合点地标、高台边缘、火圈半径、三环同心半径——<strong>着装阶段只可穿衣不可改形</strong>。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============== 2. PALETTE ============== -->
+  <section id="palette">
+    <h2><span class="num">2</span>关卡色板速查（Per-Level Palette）</h2>
+    <p class="sec-desc">从美术规格书第 2 节翻译为 hex；每关主色温 + 关键路径 + 危险色，附本图例中实际采用值。</p>
+
+    <table class="palette-tbl">
+      <thead>
+        <tr><th style="width:18%">关卡 / biome</th><th style="width:18%">主色温</th><th style="width:32%">关键路径</th><th style="width:22%">危险色</th><th>玩家 / 营火边</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="level">L1 河畔营地<br><span style="font-weight:400;color:var(--ink-soft);font-size:12px">日落金暖调</span></td>
+          <td>
+            <div class="sw-row"><span class="sw" style="background:#c9a05a"></span><span class="hex">#C9A05A 日落金</span></div>
+          </td>
+          <td>
+            <div class="sw-row"><span class="sw" style="background:#d4b483"></span><span class="hex">#D4B483 沙黄路径</span></div>
+          </td>
+          <td>
+            <div class="sw-row"><span class="sw" style="background:#7a2e2e"></span><span class="hex">#7A2E2E 暗红（血迹）</span></div>
+          </td>
+          <td rowspan="6">
+            <div class="sw-row" style="margin-bottom:6px"><span class="sw" style="background:#3fd8d8"></span><span class="hex">#3FD8D8 玩家青边</span></div>
+            <div class="sw-row" style="margin-bottom:6px"><span class="sw" style="background:#e8853d"></span><span class="hex">#E8853D 玩家橙边</span></div>
+            <div class="sw-row" style="margin-bottom:6px"><span class="sw" style="background:#ff9a3c"></span><span class="hex">#FF9A3C 营火纯橙</span></div>
+            <div class="sw-row"><span class="sw" style="background:#4a3628"></span><span class="hex">#4A3628 披风深褐</span></div>
+          </td>
+        </tr>
+        <tr>
+          <td class="level">L2 密林<br><span style="font-weight:400;color:var(--ink-soft);font-size:12px">中性偏冷绿</span></td>
+          <td><div class="sw-row"><span class="sw" style="background:#5a7a5f"></span><span class="hex">#5A7A5F 冷绿</span></div></td>
+          <td><div class="sw-row"><span class="sw" style="background:#4e3b2a"></span><span class="hex">#4E3B2A 林径深褐</span></div></td>
+          <td><div class="sw-row"><span class="sw" style="background:#a03030"></span><span class="hex">#A03030 猩红（猿群）</span></div></td>
+        </tr>
+        <tr>
+          <td class="level">L3 沼泽<br><span style="font-weight:400;color:var(--ink-soft);font-size:12px">阴冷绿灰</span></td>
+          <td><div class="sw-row"><span class="sw" style="background:#6b7a6e"></span><span class="hex">#6B7A6E 绿灰</span></div></td>
+          <td><div class="sw-row"><span class="sw" style="background:#d9c98a"></span><span class="hex">#D9C98A 浅黄干道</span></div></td>
+          <td><div class="sw-row"><span class="sw" style="background:#7a9a3a"></span><span class="hex">#7A9A3A 毒绿</span></div></td>
+        </tr>
+        <tr>
+          <td class="level">L4 峡谷哨站<br><span style="font-weight:400;color:var(--ink-soft);font-size:12px">冷蓝岩灰</span></td>
+          <td><div class="sw-row"><span class="sw" style="background:#6e7e96"></span><span class="hex">#6E7E96 冷蓝岩灰</span></div></td>
+          <td><div class="sw-row"><span class="sw" style="background:#d98a4a"></span><span class="hex">#D98A4A 暖橙崖边</span></div></td>
+          <td><div class="sw-row"><span class="sw" style="background:#5a4a7a"></span><span class="hex">#5A4A7A 紫（蚀翼）</span></div></td>
+        </tr>
+        <tr>
+          <td class="level">L5 雪山<br><span style="font-weight:400;color:var(--ink-soft);font-size:12px">冷蓝白</span></td>
+          <td><div class="sw-row"><span class="sw" style="background:#b8cce0"></span><span class="hex">#B8CCE0 冷蓝白</span></div></td>
+          <td><div class="sw-row"><span class="sw" style="background:#ff9a3c"></span><span class="hex">#FF9A3C 暖橙火圈</span></div></td>
+          <td><div class="sw-row"><span class="sw" style="background:#7ab8d9"></span><span class="hex">#7AB8D9 冰蓝</span></div></td>
+        </tr>
+        <tr>
+          <td class="level">L6 终焉哨塔<br><span style="font-weight:400;color:var(--ink-soft);font-size:12px">暗红橙（终局）</span></td>
+          <td><div class="sw-row"><span class="sw" style="background:#8a4030"></span><span class="hex">#8A4030 暗红橙</span></div></td>
+          <td><div class="sw-row"><span class="sw" style="background:#ffd98a"></span><span class="hex">#FFD98A 金内核</span></div></td>
+          <td><div class="sw-row"><span class="sw" style="background:#c43a2a"></span><span class="hex">#C43A2A 熔红</span></div></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ============== 3. CHARACTERS ============== -->
+  <section id="char">
+    <h2><span class="num">3</span>人物图例（Characters · 5 张）</h2>
+    <p class="sec-desc">玩家主角 + 3 名常驻 NPC + 8 敌种分 3 张图鉴。每张图都按"灰度剪影优先"原则验证可读性后再上色。</p>
+
+    <div class="grid">
+      <!-- Player -->
+      <div class="card">
+        <div class="img-wrap"><img src="char_player_ashuo.png" alt="玩家守望者 阿烁"></div>
+        <div class="body">
+          <span class="tag">玩家 · 主角</span>
+          <h4>守望者「阿烁」（Ashuo）</h4>
+          <p class="specs">双武器状态 · 青橙双色边缘光 · 狼纹刺青 · Top-down 3/4 in-game sprite 附图</p>
+          <ul>
+            <li><strong>主色：</strong>暖橙 #E8853D + 深褐 #4A3628（披风斗篷）</li>
+            <li><strong>可读性签名：</strong>青色 + 橙色双向描边，A1 补丁达成</li>
+            <li><strong>武器：</strong>石斧（近战）/ 木弓（远程）剪影差异明显</li>
+            <li><strong>必备状态：</strong>idle / 移动 / 近战 / 远射 / 受伤 / 建造 / 严寒发抖 / 死亡</li>
+            <li><strong>叙事：</strong>左臂狼纹——所守恰是最早吞同族之物</li>
+          </ul>
+          <div class="palette">
+            <span class="sw" data-hex="#4A3628" style="background:#4a3628"></span>
+            <span class="sw" data-hex="#E8853D" style="background:#e8853d"></span>
+            <span class="sw" data-hex="#3FD8D8" style="background:#3fd8d8"></span>
+            <span class="sw" data-hex="#FF9A3C" style="background:#ff9a3c"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- NPCs -->
+      <div class="card">
+        <div class="img-wrap"><img src="char_npcs.png" alt="NPC 三人组"></div>
+        <div class="body">
+          <span class="tag">NPC · 阵营：守望者</span>
+          <h4>长老·老烬 / 工匠·铁手 / 斥候·风信</h4>
+          <p class="specs">三人剪影+色码独立：灰袍 / 锈铁 / 蓝灰羽</p>
+          <ul>
+            <li><strong>老烬（Elder Ember）：</strong>记史者，骨杖 + 火纹袍；黎明低语推动循环</li>
+            <li><strong>铁手（Ironhand）：</strong>废铁义手 + 塔件背负；建造系统叙事面孔</li>
+            <li><strong>风信（Windletter）：</strong>羽披肩 + 号角；威胁预告演出的叙事来源</li>
+            <li><strong>声音支柱：</strong>谚语体 / 短糙 / 快碎带气声，绝不出现现代元语</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Enemies L1-L2 -->
+      <div class="card">
+        <div class="img-wrap"><img src="enemies_l1l2.png" alt="L1-L2 敌人图鉴"></div>
+        <div class="body">
+          <span class="tag">敌人 · L1–L2</span>
+          <h4>野狼 / 腐尸 / 掷石猿</h4>
+          <p class="specs">L1 教学敌 + L2 远程敌 · 剪影独特 · 前摇可见</p>
+          <ul>
+            <li><strong>野狼：</strong>低伏四足尖耳灰褐；远处嚎叫音 + 烟尘预告</li>
+            <li><strong>腐尸：</strong>直立蹒跚青灰；失名守望者残骸——悲情而非恐怖，永远可见</li>
+            <li><strong>掷石猿：</strong>健壮长臂猩红毛；<strong>抬臂前摇 = 投掷预告</strong>（0.5–0.8s）</li>
+          </ul>
+          <div class="palette">
+            <span class="sw" data-hex="#7A6A55" style="background:#7a6a55"></span>
+            <span class="sw" data-hex="#8FA3A8" style="background:#8fa3a8"></span>
+            <span class="sw" data-hex="#A03030" style="background:#a03030"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Enemies L3-L4 -->
+      <div class="card">
+        <div class="img-wrap"><img src="enemies_l3l4.png" alt="L3-L4 敌人图鉴"></div>
+        <div class="body">
+          <span class="tag">敌人 · L3–L4</span>
+          <h4>毒雾蛙 / 水下伏击体 / 蚀翼</h4>
+          <p class="specs">地形即敌 + 飞行敌 · 三种前摇预告特效</p>
+          <ul>
+            <li><strong>毒雾蛙：</strong>圆胖鼓腮毒绿；<strong>鼓腮 = 喷毒前摇</strong></li>
+            <li><strong>水下伏击体：</strong>流线鳍暗绿；<strong>水面气泡动态预告</strong>伏击点</li>
+            <li><strong>蚀翼：</strong>翼膜紫黑；<strong>崖顶阴影预告</strong>，只对空塔可锁</li>
+          </ul>
+          <div class="palette">
+            <span class="sw" data-hex="#7A9A3A" style="background:#7a9a3a"></span>
+            <span class="sw" data-hex="#3A5A4A" style="background:#3a5a4a"></span>
+            <span class="sw" data-hex="#5A4A7A" style="background:#5a4a7a"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Enemies L5-L6 + Boss -->
+      <div class="card">
+        <div class="img-wrap"><img src="enemies_l5l6_boss.png" alt="L5-L6 敌人与 BOSS"></div>
+        <div class="body">
+          <span class="tag">敌人 · L5–L6 + BOSS</span>
+          <h4>雪原兽潮体 / 荒野之王</h4>
+          <p class="specs">群涌 + 三阶段 BOSS · 全屏预警</p>
+          <ul>
+            <li><strong>雪原兽潮体：</strong>小而快冰蓝白成群；<strong>雪幕涌动预告</strong>群体来袭</li>
+            <li><strong>荒野之王 BOSS：</strong>巨型熔红黑兽，<strong>三阶段剪影</strong>：① 冲撞（不信你挡得住）② 召兽群（唤回长夜亡魂）③ 狂暴（火光临界时绝望一扑）</li>
+            <li><strong>演出提示：</strong>BOSS 无对白，台词应是"环境音"——风里夹着无数失名之人的低语</li>
+          </ul>
+          <div class="palette">
+            <span class="sw" data-hex="#7AB8D9" style="background:#7ab8d9"></span>
+            <span class="sw" data-hex="#C43A2A" style="background:#c43a2a"></span>
+            <span class="sw" data-hex="#1A1212" style="background:#1a1212"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== 4. PROPS ============== -->
+  <section id="props">
+    <h2><span class="num">4</span>道具图例（Props · 2 张）</h2>
+    <p class="sec-desc">6 类防御建筑（功能色编码）+ 5 种资源节点 + 5 件环境叙事道具。玩家凭颜色+剪影 3 秒内辨类型。</p>
+
+    <div class="grid">
+      <div class="card">
+        <div class="img-wrap"><img src="props_towers.png" alt="防御建筑全家福"></div>
+        <div class="body">
+          <span class="tag">防御建筑 · 6 类</span>
+          <h4>塔 / 墙 / 陷阱 / 火 — 功能色编码</h4>
+          <p class="specs">统一剪影差异 + 颜色双编码（色盲安全）</p>
+          <ul>
+            <li><strong>木桩墙 Stake Wall</strong> · 棕 · 矮栅（阻挡）</li>
+            <li><strong>箭塔 Arrow Tower</strong> · 蓝灰 · 高塔+弓（对地远程）</li>
+            <li><strong>对空塔 Anti-Air Tower</strong> · 亮青 · 旋转十字（L4+ 解锁）</li>
+            <li><strong>陷阱 Spike Trap</strong> · 黄黑条纹 · 地面机关（控场）</li>
+            <li><strong>营火 Campfire</strong> · 纯橙 #FF9A3C · 火堆（安全锚 + L5 取暖）</li>
+            <li><strong>燃油沟 Fuel Trench</strong> · 暗红 #C43A2A · 沟槽（L6 BOSS AOE）</li>
+          </ul>
+          <p class="specs" style="margin-top:8px"><strong>功能色 vs 装饰色：</strong>本表 6 色 = 功能色，禁止挪作他用。装饰色仅用于环境叙事道具。</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="img-wrap"><img src="props_resources_narrative.png" alt="资源与叙事道具"></div>
+        <div class="body">
+          <span class="tag">资源 + 叙事道具</span>
+          <h4>5 种资源节点 + 5 件环境叙事</h4>
+          <p class="specs">资源用暖色脉冲 + 图标，3 秒内可辨；叙事道具 ≥ 3 处/关</p>
+          <ul>
+            <li><strong>资源（白昼采集）：</strong>木 / 石 / 纤 / 食 / 废铁（稀有筑塔人遗物）</li>
+            <li><strong>叙事道具：</strong>半沉独木舟 / 熄灭篝火堆 / 爪痕树干 / 冻僵旅人+雪埋旗 / 守望者刻名石碑</li>
+            <li><strong>设计锁：</strong>刻名石碑 = 失名者墙的伏笔；满墙刻名 = L6 顶层核心</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== 5. LEVELS ============== -->
+  <section id="levels">
+    <h2><span class="num">5</span>关卡布景图例（Levels · 6 张）</h2>
+    <p class="sec-desc">L1 河畔营地 → L6 终焉哨塔。每关主色温独立、营火为全图最亮光源、关键路径亮度 &gt; 可选路径、≥ 3 处叙事道具。</p>
+
+    <div class="grid">
+      <div class="card tall">
+        <div class="img-wrap"><img src="level_l1_riverside.png" alt="L1 河畔营地"></div>
+        <div class="body">
+          <span class="tag">L1 · 河畔营地（教学关）</span>
+          <h4>日落金暖调 · 1 路径 · 张力低</h4>
+          <p class="specs">新机制：基础布防 + 近战 · 昼 3:00 / 夜 4:00</p>
+          <ul>
+            <li><strong>主调：</strong>日落金 #C9A05A + 沙黄 #D4B483 · 暗红 #7A2E2E 血迹</li>
+            <li><strong>最亮光源：</strong>营火纯橙；夜晚敌来向可见（远烟）</li>
+            <li><strong>叙事：</strong>半沉独木舟 + 熄灭篝火堆 + 完好营地 →「上一队覆没，你还来得及」</li>
+            <li><strong>几何锁：</strong>营火 8m 半径不可重建（gameplay-critical）</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card tall">
+        <div class="img-wrap"><img src="level_l2_forest.png" alt="L2 密林"></div>
+        <div class="body">
+          <span class="tag">L2 · 密林（多路径）</span>
+          <h4>冷绿双路径 · 2 路径 · 张力中</h4>
+          <p class="specs">新机制：多路径 + 侧翼 + 远程敌 · 昼 2:45 / 夜 5:30</p>
+          <ul>
+            <li><strong>主调：</strong>冷绿 #5A7A5F + 林径深褐 #4E3B2A · 猩红 #A03030 猿群</li>
+            <li><strong>路径分色：</strong>沙黄 vs 深褐地表色；倒树为汇合地标</li>
+            <li><strong>叙事：</strong>树干爪痕 + 猿弃巢 →「兽群领地，人类是入侵者」</li>
+            <li><strong>战术：</strong>汇合点交叉火力 / 分塔两路 / 亲自游走</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card tall">
+        <div class="img-wrap"><img src="level_l3_swamp.png" alt="L3 沼泽"></div>
+        <div class="body">
+          <span class="tag">L3 · 沼泽（地形即敌）</span>
+          <h4>绿灰三色分区 · 2+水 路径 · 张力中高</h4>
+          <p class="specs">新机制：地形减速 + 水中伏击 + 毒 · 昼 2:30 / 夜 6:30</p>
+          <ul>
+            <li><strong>三色地形：</strong>泥沼暗绿 / 深水近黑 / 干道浅黄 #D9C98A</li>
+            <li><strong>伏击预告：</strong>水面气泡 = 水下伏击点动态警示</li>
+            <li><strong>叙事：</strong>半沉木桩 + 生锈渔具 + 水下白骨 →「被沼泽吞没的聚落」</li>
+            <li><strong>毒色：</strong>毒绿 #7A9A3A（毒雾蛙喷吐范围）</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card tall">
+        <div class="img-wrap"><img src="level_l4_canyon.png" alt="L4 峡谷哨站"></div>
+        <div class="body">
+          <span class="tag">L4 · 峡谷哨站（立体战）</span>
+          <h4>冷蓝岩灰 · 3 路径 · 张力高</h4>
+          <p class="specs">新机制：高低差 + 飞行敌 + 对空 · 昼 2:15 / 夜 7:00</p>
+          <ul>
+            <li><strong>主调：</strong>冷蓝岩灰 #6E7E96 + 暖橙崖边 #D98A4A</li>
+            <li><strong>飞行敌色：</strong>紫 #5A4A7A（蚀翼）</li>
+            <li><strong>路径：</strong>两条崖壁窄道 + 一条谷底宽道</li>
+            <li><strong>叙事：</strong>废瞭望塔 + 锈缆车 →「文明前哨，如今只剩风声」</li>
+            <li><strong>可读性：</strong>高台发光警示带（亮青）= 占据高地价值</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card tall">
+        <div class="img-wrap"><img src="level_l5_snow.png" alt="L5 雪山"></div>
+        <div class="body">
+          <span class="tag">L5 · 雪山（严寒/兽潮）</span>
+          <h4>冷蓝白暖圈 · 3 路径 · 张力高</h4>
+          <p class="specs">新机制：严寒（视野↓/无法回血）+ 兽潮 · 昼 2:00 / 夜 8:00</p>
+          <ul>
+            <li><strong>主调：</strong>冷蓝白 #B8CCE0 + 暖橙火圈 #FF9A3C vs 圈外冷蓝 #7AB8D9</li>
+            <li><strong>A1 验证：</strong>玩家凭青边 #3FD8D8 在冷蓝背景中 3 秒内可定位（达成）</li>
+            <li><strong>叙事：</strong>冻僵旅人 + 雪埋旗帜 →「你的火是雪地唯一橙」</li>
+            <li><strong>视觉机制：</strong>圈外持续掉血 =「火外即野」叙事化</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card tall">
+        <div class="img-wrap"><img src="level_l6_volcano.png" alt="L6 终焉哨塔"></div>
+        <div class="body">
+          <span class="tag">L6 · 终焉哨塔（终局 BOSS）</span>
+          <h4>暗红橙三环 · 多环 · 张力极值</h4>
+          <p class="specs">新机制：全机制叠加 + BOSS 三阶段 · 昼 1:45 / 夜 9:00</p>
+          <ul>
+            <li><strong>三环光色分层：</strong>外环冷灰 / 中环暖橙 / 内核金 #FFD98A</li>
+            <li><strong>核心：</strong>塔顶刻满历届守望者之名 ——「你是最后一个还来的人」</li>
+            <li><strong>燃油沟：</strong>暗红 #C43A2A 沿环状铺开，BOSS AOE 战场</li>
+            <li><strong>BOSS 预警：</strong>全屏红光晕 = 野之神亲临；阶段血条 = 三段战斗</li>
+            <li><strong>结局钩：</strong>撑过今夜，火光传予「后来者」——开放式留白</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== 6. BUDGET ============== -->
+  <section id="budget">
+    <h2><span class="num">6</span>资产预算（Asset Budget Spec）</h2>
+    <p class="sec-desc">从《美术需求规格书》第 10 节必备清单 + 第 8 节几何锁定项提取。着装修剪前必对照。</p>
+
+    <div class="grid">
+      <div class="card">
+        <div class="body">
+          <span class="tag">角色资产</span>
+          <h4>Player × 2 武器状态套件</h4>
+          <ul>
+            <li>石斧（近战）/ 木弓（远程） — 各 8 状态 × 6 帧</li>
+            <li>PNG 透明 / 64 / 128px 双尺寸 / pivot 居中脚底</li>
+            <li>命名 <code>player_ashuo_&lt;state&gt;@&lt;frames&gt;</code></li>
+            <li>LOD：玩家只有 LOD0（玩家数量有限）</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card">
+        <div class="body">
+          <span class="tag">敌人资产</span>
+          <h4>8 敌种（含 BOSS 三阶段）</h4>
+          <ul>
+            <li>野狼 / 腐尸 / 掷石猿 / 毒雾蛙 / 水下伏击 / 蚀翼 / 雪原兽潮 / 荒野之王</li>
+            <li>BOSS 三阶段独立素材 + 阶段切换过渡帧</li>
+            <li>每种敌 ≥ 4 状态：idle / 移动 / 攻击前摇 / 受击 / 死亡</li>
+            <li>前摇 0.5–0.8s 特效：抬臂 / 鼓腮 / 阴影 / 气泡 / 雪幕</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card">
+        <div class="body">
+          <span class="tag">建筑资产</span>
+          <h4>6 类塔 / 建筑</h4>
+          <ul>
+            <li>木桩墙 / 箭塔 / 对空塔 / 陷阱 / 营火 / 燃油沟</li>
+            <li>统一 Top-down 3/4 视角，128/256px 双尺寸</li>
+            <li>升级版本（T2 / T3）通过颜色饱和度+贴图复杂度表达</li>
+            <li>营火必须纯暖橙，禁含青色成分（A1 补丁）</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card">
+        <div class="body">
+          <span class="tag">场景资产</span>
+          <h4>6 关地形瓦片集</h4>
+          <ul>
+            <li>32 / 64px 对齐网格 tile set</li>
+            <li>每关 ≥ 3 处叙事道具（详见关卡卡牌）</li>
+            <li>营火 / 路径 / 资源点统一标记 sprite</li>
+            <li>HUD 套件（波次计时 / 资源 / 建造菜单 / 黎明结算）</li>
+            <li>威胁预告特效（烟 / 嚎叫 / 光点）+ 天气粒子（风雪 / 毒雾）</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== 7. ACCEPTANCE CHECK ============== -->
+  <section id="check">
+    <h2><span class="num">7</span>验收对照（Acceptance Checklist）</h2>
+    <p class="sec-desc">合并《美术需求规格书》第 11 节与《美术约束补丁》第 6 节。本图例阶段仅作"风格锚点验收"，逐项打勾。</p>
+
+    <div class="check">
+      <h3>规格书第 11 节 · 美术侧验收</h3>
+      <ul>
+        <li>任意一关，玩家离屏 3 秒内能凭剪影找回自己 — <strong>玩家青橙双色边</strong>达成</li>
+        <li>每种敌人交战前可见且有前摇 — <strong>8 敌种前摇动作 0.5–0.8s</strong>（抬臂/鼓腮/阴影/气泡/雪幕）</li>
+        <li>关键路径亮度 &gt; 可选路径 — 沙黄/浅黄/暖橙崖边等关键路径色全部亮度 &gt; 环境 30%+</li>
+        <li>无「像出口的死路」 — 死路用冷色 + 封闭几何，每关 ≥ 3 叙事道具引导</li>
+        <li>每关 ≥ 3 处叙事道具 — L1 半沉独木舟+熄灭篝火+完好营地；L2 爪痕+弃巢+倒树；L3 沉村+渔具+白骨；L4 废塔+锈缆+古石；L5 冻僵+雪埋旗+失败者遗物；L6 三层刻名+熔岩沟+BOSS 阴影</li>
+        <li>第 8 节几何锁定项未被改形 — 营火 8m、路径中线/宽度、汇合点、高台边缘、火圈半径、三环同心半径</li>
+      </ul>
+    </div>
+
+    <div class="check" style="margin-top:14px">
+      <h3>约束补丁第 6 节 · 追加验收</h3>
+      <ul>
+        <li>全关 PPU = 64，无尺度漂移 — 玩家 64/128px、塔 128/256px、瓦片 32/64px 严格对齐</li>
+        <li>色盲模拟下危险 / 安全仍可辨 — 危险=红+⚠三角；安全=暖光+圆环描边（形状优先于颜色）</li>
+        <li>雪地中玩家凭青边可定位 — L5 图中已验证 cyan rim 在冷蓝白背景上 3 秒内可定位</li>
+        <li>所有敌种前摇 0.5–0.8s 特效就位 — 抬臂（掷石猿）/ 鼓腮（毒雾蛙）/ 崖顶阴影（蚀翼）/ 水面气泡（水下伏击）/ 雪幕涌动（兽潮）</li>
+        <li>高压粒子下 HUD 对比度 ≥ 4.5:1 — HUD 走描边 + 强对比，暴风雪/毒雾场景下仍可读</li>
+      </ul>
+    </div>
+
+    <div class="check" style="margin-top:14px">
+      <h3>下阶段交付物（从本图例到生产）</h3>
+      <ul>
+        <li>灰盒占位（纯色块）→ 供程序联调，<strong>先于</strong>精稿</li>
+        <li>玩家 + 敌人灰度剪影稿 → 确认可读性再上色</li>
+        <li>每关 mood board 3–5 张 → 锁定本关色温 / 氛围 / 剪影</li>
+        <li>源文件（.aseprite / .psd）+ 主色 hex → 便于跨关统一改色</li>
+        <li>几何锁定项测量回灌 → 确认 §8 锚点未被改形</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    余烬守望 · 美术效果图例总览 v1.0 · 由 TechnicalArtist 基于《美术需求规格书》《美术约束补丁》《世界观与背景故事》生成 · 2026-08-26
+  </footer>
+</div>
+</body>
+</html>

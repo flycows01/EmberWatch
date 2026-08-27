@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 
 namespace EmberWatch
 {
@@ -8,7 +9,11 @@ namespace EmberWatch
     /// <summary>
     /// 总控制器：编排阶段状态机，串起各系统。对应《系统设计补充GDD》§1/§2。
     /// Inspector 中把各系统组件与 coreTransform（营火锚点）拖入。
+    ///
+    /// 执行序 -100：保证本类的 Update（含 input.PollFrame 快照）在 PlayerController /
+    /// BuildController 等消费者之前运行，使本帧输入快照在消费者读取时已就绪。
     /// </summary>
+    [DefaultExecutionOrder(-100)]
     public class GameManager : MonoBehaviour
     {
         public static GameManager Instance { get; private set; }
@@ -31,6 +36,9 @@ namespace EmberWatch
         [Header("建造模式（P0-1）")]
         public bool isBuildMode = false;        // 全局建造模式标志（B 键切换）
         public BuildController buildController; // 建造输入 + 放置闭环
+
+        /// <summary>输入抽象层（ADR-001）。PC 键鼠 / 移动端触控共用；由 Start 按平台选择实现。</summary>
+        public IInputProvider input { get; private set; }
 
         // 灰盒对象引用（兜底：供 GreyboxGUI 用 IMGUI 渲染，确保 Renderer2D 下也可见）
         GameObject _gbGround, _gbPath, _gbCampfire;
@@ -70,6 +78,12 @@ namespace EmberWatch
             }
             if (ui == null) ui = gameObject.AddComponent<UIManager>();
             if (buildController == null) buildController = gameObject.AddComponent<BuildController>();
+            // 输入抽象层：移动端优先、PC 副路径（键鼠）。两者皆可编译可跑。
+            if (input == null)
+                input = Application.isMobilePlatform
+                    ? (IInputProvider)gameObject.AddComponent<TouchInput>()
+                    : gameObject.AddComponent<KeyboardMouseInput>();
+            EnsureEventSystem(); // 让 UIManager 的建造/采集按钮可被点击（PC 鼠标 / 移动端触控）
             player.enemyMask = -1; // 灰盒阶段命中全部层
 
             // 灰盒自举：相机框住战场 + 生成可见占位体（地面/路径/营火）。
@@ -184,6 +198,7 @@ namespace EmberWatch
         public void StartLevel(LevelConfig cfg)
         {
             level = cfg;
+            BlockerRegistry.Clear(); // 每关重置阻挡物（避免上一局墙体残留影响本局寻路）
             coreMaxHP = cfg.coreHP;
             coreHP = coreMaxHP;
 
@@ -234,6 +249,7 @@ namespace EmberWatch
             if (phase == GamePhase.Victory || phase == GamePhase.Defeat) return;
 
             phaseTimer -= Time.deltaTime;
+            input?.PollFrame(); // 每帧顶部已无更早时机；此处紧邻消费前再保底快照一次
             ui.UpdatePhase(phase, Mathf.Max(0f, phaseTimer));
 
             if (phase == GamePhase.Dawn && phaseTimer <= 0) EnterPhase(GamePhase.Day);
@@ -249,6 +265,15 @@ namespace EmberWatch
             coreHP -= dmg;
             ui.UpdateCore(coreHP, coreMaxHP);
             if (coreHP <= 0) EnterPhase(GamePhase.Defeat);
+        }
+
+        // 保证场景存在 EventSystem，使 UIManager 的建造/采集按钮（PC 鼠标 / 移动端触控）可点击。
+        void EnsureEventSystem()
+        {
+            if (FindObjectOfType<EventSystem>() != null) return;
+            var go = new GameObject("EventSystem");
+            go.AddComponent<EventSystem>();
+            go.AddComponent<StandaloneInputModule>();
         }
 
         // 玩家阵亡 = 本夜失败（D3）
